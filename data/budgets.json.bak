@@ -1,0 +1,16 @@
+[
+  {
+    "id": "b1",
+    "year": 2025,
+    "costCenter": "GENERAL",
+    "accountCode": "5.1.01",
+    "amount": 50000
+  },
+  {
+    "id": "b2",
+    "year": 2025,
+    "costCenter": "VENTAS",
+    "accountCode": "5.1.02",
+    "amount": 30000
+  }
+]

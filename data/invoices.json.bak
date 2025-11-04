@@ -1,0 +1,179 @@
+[
+  {
+    "id": "inv1",
+    "kind": "AR",
+    "partyId": "c1",
+    "date": "2025-10-19",
+    "dueDate": "2025-11-18",
+    "currency": "GTQ",
+    "reference": "FAC-1001",
+    "amount": 1500,
+    "status": "OPEN",
+    "accountCode": "1.2.01",
+    "applications": []
+  },
+  {
+    "id": "inv2",
+    "kind": "AR",
+    "partyId": "c2",
+    "date": "2025-10-09",
+    "dueDate": "2025-11-08",
+    "currency": "GTQ",
+    "reference": "FAC-1002",
+    "amount": 2300,
+    "status": "OPEN",
+    "accountCode": "1.2.01",
+    "applications": [
+      {
+        "date": "2025-10-24",
+        "amount": 500,
+        "reference": "AB-01"
+      }
+    ]
+  },
+  {
+    "id": "inv3",
+    "kind": "AP",
+    "partyId": "s1",
+    "date": "2025-10-22",
+    "dueDate": "2025-11-21",
+    "currency": "GTQ",
+    "reference": "PROV-2001",
+    "amount": 900,
+    "status": "OPEN",
+    "accountCode": "2.1.01",
+    "applications": []
+  },
+  {
+    "id": "inv4",
+    "kind": "AP",
+    "partyId": "s2",
+    "date": "2025-10-14",
+    "dueDate": "2025-11-13",
+    "currency": "GTQ",
+    "reference": "PROV-2002",
+    "amount": 1200,
+    "status": "OPEN",
+    "accountCode": "2.1.01",
+    "applications": [
+      {
+        "date": "2025-10-27",
+        "amount": 200,
+        "reference": "AB-02"
+      }
+    ]
+  },
+  {
+    "id": "inv5",
+    "kind": "AR",
+    "partyId": "c3",
+    "date": "2025-10-26",
+    "dueDate": "2025-11-25",
+    "currency": "GTQ",
+    "reference": "FAC-1003",
+    "amount": 500,
+    "status": "OPEN",
+    "accountCode": "1.2.01",
+    "applications": []
+  },
+  {
+    "id": "16c2692b-9ef2-4d49-8320-bdfaad281a1e",
+    "kind": "AP",
+    "partyId": "s8",
+    "date": "2025-10-29",
+    "currency": "GTQ",
+    "reference": "FAC-006",
+    "amount": 0,
+    "status": "OPEN",
+    "accountCode": "1.2.01",
+    "applications": []
+  },
+  {
+    "id": "a79b8181-6ca1-465e-a2ab-d401b62a1d67",
+    "kind": "AR",
+    "partyId": "c087",
+    "date": "2025-10-30",
+    "currency": "GTQ",
+    "reference": "FAC-001",
+    "amount": 200,
+    "status": "OPEN",
+    "accountCode": "1.2.01",
+    "applications": []
+  },
+  {
+    "id": "8d2d678a-0664-4d7f-b3e3-fd893499eb56",
+    "kind": "AR",
+    "partyId": "c001",
+    "date": "2025-10-30",
+    "currency": "GTQ",
+    "reference": "FAC-100",
+    "amount": 2000,
+    "status": "OPEN",
+    "accountCode": "1.2.01",
+    "applications": []
+  },
+  {
+    "id": "d9a3b4af-ffff-4aff-b838-90efad44a38f",
+    "kind": "AR",
+    "ref": "FAC-2025-00001",
+    "date": "2025-10-31",
+    "partyId": "c001",
+    "currency": "GTQ",
+    "amount": 428.96,
+    "applied": 0,
+    "balance": 428.96,
+    "status": "OPEN",
+    "arAccount": "1.2.01",
+    "revAccount": "4.1.01",
+    "memo": "Venta FAC-2025-00001",
+    "createdAt": "2025-10-31T05:59:38.029Z"
+  },
+  {
+    "id": "1d0a93d8-48ad-46eb-b840-e8f36d273313",
+    "kind": "AR",
+    "ref": "FAC-2025-00002",
+    "date": "2025-10-31",
+    "partyId": "c001",
+    "currency": "GTQ",
+    "amount": 833.28,
+    "applied": 0,
+    "balance": 833.28,
+    "status": "OPEN",
+    "arAccount": "1.2.01",
+    "revAccount": "4.1.01",
+    "memo": "Venta FAC-2025-00002",
+    "createdAt": "2025-10-31T06:08:01.649Z"
+  },
+  {
+    "id": "cf6f7b65-fc34-4886-9fb4-326e68ec5d10",
+    "kind": "AR",
+    "ref": "FAC-2025-00003",
+    "date": "2025-10-31",
+    "partyId": "c001",
+    "currency": "GTQ",
+    "amount": 833.28,
+    "applied": 0,
+    "balance": 833.28,
+    "status": "OPEN",
+    "arAccount": "1.2.01",
+    "revAccount": "4.1.01",
+    "memo": "Venta FAC-2025-00003",
+    "createdAt": "2025-10-31T06:09:53.301Z"
+  },
+  {
+    "id": "a59c2ddb-881e-4919-8cfa-85647a2b78a9",
+    "kind": "AR",
+    "ref": "FAC-2025-00004",
+    "date": "2025-10-31",
+    "partyId": "c001",
+    "currency": "GTQ",
+    "amount": 833.28,
+    "applied": 0,
+    "balance": 833.28,
+    "status": "OPEN",
+    "arAccount": "1.2.01",
+    "revAccount": "4.1.01",
+    "memo": "Venta FAC-2025-00004",
+    "createdAt": "2025-10-31T06:10:21.246Z"
+  }
+]

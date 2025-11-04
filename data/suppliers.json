@@ -1,0 +1,4292 @@
+[
+  {
+    "id": "s001",
+    "country": "GT",
+    "nit": "96057372",
+    "legalName": "Distribuciones Barrios Edgar SpA",
+    "tradeName": "Distribuciones Barrios Edgars",
+    "email": "distribuciones@outlook.com",
+    "phone": "59281446",
+    "address": {
+      "line1": "Av. Paulista 36-28",
+      "line2": "",
+      "city": "Guatemala",
+      "state": "São Paulo",
+      "postalCode": "94878"
+    },
+    "category": "OTRO",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01",
+    "updatedAt": "2025-10-30T01:03:02.943Z"
+  },
+  {
+    "id": "s002",
+    "country": "PA",
+    "taxIdForeign": "GBX4EIVWSTVS",
+    "legalName": "Logística Garcia Ivan S.A.",
+    "tradeName": "Logística Garcia Ivan",
+    "email": "logísticagarci@outlook.com",
+    "phone": "772672495953",
+    "address": {
+      "line1": "Broadway 85-4",
+      "line2": "",
+      "city": "Ciudad de Panamá",
+      "state": "San José",
+      "postalCode": "87600"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s003",
+    "country": "GT",
+    "nit": "56814479",
+    "legalName": "Distribuciones Vasquez Monica Corp.",
+    "tradeName": "Distribuciones Vasquez Monica",
+    "email": "distribuciones@gmail.com",
+    "phone": "79358557",
+    "address": {
+      "line1": "6a Avenida 32-33",
+      "line2": "",
+      "city": "Antigua",
+      "state": "Antioquia",
+      "postalCode": "18967"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s004",
+    "country": "ES",
+    "taxIdForeign": "0CEUOMW7Y5DB",
+    "legalName": "Ferretería Fuentes Luisa S.A.",
+    "tradeName": "Ferretería Fuentes Luisa",
+    "email": "ferreteríafuen@empresa.es",
+    "phone": "4277289912832",
+    "address": {
+      "line1": "Nanjing Rd 6-48",
+      "line2": "",
+      "city": "Valencia",
+      "state": "Guangdong",
+      "postalCode": "49379"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01",
+    "updatedAt": "2025-10-30T01:03:20.696Z"
+  },
+  {
+    "id": "s005",
+    "country": "CR",
+    "taxIdForeign": "0XOSAURH8",
+    "legalName": "Comercial Alvarado Miguel Ltd.",
+    "tradeName": "Comercial Alvarado Miguel",
+    "email": "comercialalvar@gmail.com",
+    "phone": "405956210339982",
+    "address": {
+      "line1": "Nanjing Rd 47-77",
+      "line2": "",
+      "city": "San José",
+      "state": "Antioquia",
+      "postalCode": "38802"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s006",
+    "country": "HN",
+    "taxIdForeign": "4462XG7ZI",
+    "legalName": "Comercial Castillo Luis Corp.",
+    "tradeName": "Comercial Castillo Luis",
+    "email": "comercialcasti@empresa.hn",
+    "phone": "6454272086",
+    "address": {
+      "line1": "Paseo de la Reforma 95-76",
+      "line2": "",
+      "city": "Tegucigalpa",
+      "state": "Panamá",
+      "postalCode": "70484"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s007",
+    "country": "US",
+    "taxIdForeign": "3FEMLVLYRM",
+    "legalName": "Suministros Zacarias Paola S.A.",
+    "tradeName": "Suministros Zacarias Paola",
+    "email": "suministroszac@empresa.us",
+    "phone": "5315648568",
+    "address": {
+      "line1": "Nanjing Rd 41-57",
+      "line2": "",
+      "city": "Los Angeles",
+      "state": "San Salvador",
+      "postalCode": "15142"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s008",
+    "country": "BR",
+    "taxIdForeign": "M2206V7",
+    "legalName": "Comercial Flores Jose SpA",
+    "tradeName": "Comercial Flores Jose",
+    "email": "comercialflore@empresa.br",
+    "phone": "104655496",
+    "address": {
+      "line1": "Zona 18 91-41",
+      "line2": "",
+      "city": "Rio de Janeiro",
+      "state": "Francisco Morazán",
+      "postalCode": "33616"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s009",
+    "country": "BR",
+    "taxIdForeign": "PY5YPT6U772E",
+    "legalName": "Logística Campos Diana S.R.L.",
+    "tradeName": "Logística Campos Diana",
+    "email": "logísticacampo@outlook.com",
+    "phone": "52262039858",
+    "address": {
+      "line1": "Av. Paulista 9-92",
+      "line2": "",
+      "city": "Curitiba",
+      "state": "Guangdong",
+      "postalCode": "10281"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s010",
+    "country": "GT",
+    "nit": "52173731",
+    "legalName": "Cerinor Hernandez Ivan Corp.",
+    "tradeName": "Cerinor Hernandez Ivan",
+    "email": "cerinorhernand@gmail.com",
+    "phone": "46628241",
+    "address": {
+      "line1": "Zona 12 56-96",
+      "line2": "",
+      "city": "Mixco",
+      "state": "San José",
+      "postalCode": "37539"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s011",
+    "country": "BR",
+    "taxIdForeign": "A0150V7P5T4B",
+    "legalName": "Cerinor Solis Sergio S.R.L.",
+    "tradeName": "Cerinor Solis Sergio",
+    "email": "cerinorsolisse@outlook.com",
+    "phone": "48823596085",
+    "address": {
+      "line1": "Calzada Roosevelt 47-57",
+      "line2": "",
+      "city": "São Paulo",
+      "state": "Madrid",
+      "postalCode": "90456"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s012",
+    "country": "MX",
+    "taxIdForeign": "R6BW6DR",
+    "legalName": "Logística Mazariegos Hugo S.A.",
+    "tradeName": "Logística Mazariegos Hugo",
+    "email": "logísticamazar@empresa.mx",
+    "phone": "76306616229",
+    "address": {
+      "line1": "Zona 11 9-66",
+      "line2": "",
+      "city": "CDMX",
+      "state": "Panamá",
+      "postalCode": "5329"
+    },
+    "category": "FERRETERIA",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s013",
+    "country": "GT",
+    "nit": "97062659",
+    "legalName": "Importaciones Hernandez Veronica S.A.",
+    "tradeName": "Importaciones Hernandez Veronica",
+    "email": "importacionesh@outlook.com",
+    "phone": "34239790",
+    "address": {
+      "line1": "Zona 1 54-83",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "São Paulo",
+      "postalCode": "69450"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s014",
+    "country": "BR",
+    "taxIdForeign": "EV4QEE2AWCNG",
+    "legalName": "Importaciones Perez Pedro Corp.",
+    "tradeName": "Importaciones Perez Pedro",
+    "email": "importacionesp@empresa.br",
+    "phone": "9906782618859",
+    "address": {
+      "line1": "Av. Insurgentes 90-66",
+      "line2": "",
+      "city": "São Paulo",
+      "state": "Florida",
+      "postalCode": "84567"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_14.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s015",
+    "country": "GT",
+    "nit": "40110489",
+    "legalName": "Ferretería Solis Andrea S.A. de C.V.",
+    "tradeName": "Ferretería Solis Andrea",
+    "email": "ferreteríasoli@outlook.com",
+    "phone": "79649909",
+    "address": {
+      "line1": "Boulevard Liberación 67-99",
+      "line2": "",
+      "city": "Mixco",
+      "state": "Madrid",
+      "postalCode": "13900"
+    },
+    "category": "LOGISTICA",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s016",
+    "country": "CO",
+    "taxIdForeign": "61XB0U",
+    "legalName": "Ferretería Santos Liliana Corp.",
+    "tradeName": "Ferretería Santos Liliana",
+    "email": "ferreteríasant@outlook.com",
+    "phone": "231555651022752",
+    "address": {
+      "line1": "Av. Insurgentes 72-79",
+      "line2": "",
+      "city": "Bogotá",
+      "state": "San José",
+      "postalCode": "79414"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s017",
+    "country": "ES",
+    "taxIdForeign": "J3DQ0XD",
+    "legalName": "LockTech Flores Beatriz Corp.",
+    "tradeName": "LockTech Flores Beatriz",
+    "email": "locktechflores@empresa.es",
+    "phone": "36726879649442",
+    "address": {
+      "line1": "Zona 12 79-40",
+      "line2": "",
+      "city": "Valencia",
+      "state": "Madrid",
+      "postalCode": "39704"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s018",
+    "country": "CO",
+    "taxIdForeign": "SY0SQK3WM",
+    "legalName": "LockTech Fuentes Juan S.A.",
+    "tradeName": "LockTech Fuentes Juan",
+    "email": "locktechfuente@empresa.co",
+    "phone": "476458664780",
+    "address": {
+      "line1": "6a Avenida 52-80",
+      "line2": "",
+      "city": "Medellín",
+      "state": "Antioquia",
+      "postalCode": "48789"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s019",
+    "country": "SV",
+    "taxIdForeign": "2QR2FK735",
+    "legalName": "Logística Lopez Pablo Ltd.",
+    "tradeName": "Logística Lopez Pablo",
+    "email": "logísticalopez@empresa.sv",
+    "phone": "4645694358",
+    "address": {
+      "line1": "Zona 1 93-72",
+      "line2": "",
+      "city": "San Salvador",
+      "state": "São Paulo",
+      "postalCode": "24106"
+    },
+    "category": "OTRO",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s020",
+    "country": "MX",
+    "taxIdForeign": "4XG9BF",
+    "legalName": "Importaciones Mendez Carlos S.A. de C.V.",
+    "tradeName": "Importaciones Mendez Carlos",
+    "email": "importacionesm@gmail.com",
+    "phone": "23245429867039",
+    "address": {
+      "line1": "Avenida Reforma 15-13",
+      "line2": "",
+      "city": "CDMX",
+      "state": "Florida",
+      "postalCode": "17994"
+    },
+    "category": "OTRO",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_20.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s021",
+    "country": "GT",
+    "nit": "44225900",
+    "legalName": "Importaciones Ramirez Diego S.R.L.",
+    "tradeName": "Importaciones Ramirez Diego",
+    "email": "importacionesr@outlook.com",
+    "phone": "76457315",
+    "address": {
+      "line1": "Paseo de la Reforma 86-68",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "San José",
+      "postalCode": "97020"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s022",
+    "country": "CO",
+    "taxIdForeign": "79EE7XX5CDA",
+    "legalName": "Comercial Vargas Alejandra Corp.",
+    "tradeName": "Comercial Vargas Alejandra",
+    "email": "comercialvarga@outlook.com",
+    "phone": "714681526",
+    "address": {
+      "line1": "Gran Vía 4-81",
+      "line2": "",
+      "city": "Bogotá",
+      "state": "Madrid",
+      "postalCode": "91780"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_22.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s023",
+    "country": "MX",
+    "taxIdForeign": "UNNMRA07B3",
+    "legalName": "LockTech Barrios Liliana SpA",
+    "tradeName": "LockTech Barrios Liliana",
+    "email": "locktechbarrio@empresa.mx",
+    "phone": "748834411",
+    "address": {
+      "line1": "Broadway 82-5",
+      "line2": "",
+      "city": "Guadalajara",
+      "state": "San José",
+      "postalCode": "55631"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s024",
+    "country": "MX",
+    "taxIdForeign": "JGVG8FFH2CM",
+    "legalName": "Ferretería Santos Edgar SpA",
+    "tradeName": "Ferretería Santos Edgar",
+    "email": "ferreteríasant@empresa.mx",
+    "phone": "76217390",
+    "address": {
+      "line1": "Av. Paulista 50-71",
+      "line2": "",
+      "city": "CDMX",
+      "state": "Guatemala",
+      "postalCode": "25708"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s025",
+    "country": "PA",
+    "taxIdForeign": "3UGJLGR0",
+    "legalName": "Comercial Vasquez Claudia SpA",
+    "tradeName": "Comercial Vasquez Claudia",
+    "email": "comercialvasqu@empresa.pa",
+    "phone": "1068673797858",
+    "address": {
+      "line1": "Broadway 15-66",
+      "line2": "",
+      "city": "Ciudad de Panamá",
+      "state": "São Paulo",
+      "postalCode": "65267"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s026",
+    "country": "BR",
+    "taxIdForeign": "GRM8IWXR",
+    "legalName": "Distribuciones Fuentes Gabriela Corp.",
+    "tradeName": "Distribuciones Fuentes Gabriela",
+    "email": "distribuciones@outlook.com",
+    "phone": "998075781",
+    "address": {
+      "line1": "Av. Paulista 51-99",
+      "line2": "",
+      "city": "São Paulo",
+      "state": "Antioquia",
+      "postalCode": "95005"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s027",
+    "country": "GT",
+    "nit": "13571791",
+    "legalName": "Suministros Escobar Alejandra S.A.",
+    "tradeName": "Suministros Escobar Alejandra",
+    "email": "suministrosesc@outlook.com",
+    "phone": "36031424",
+    "address": {
+      "line1": "Zona 18 64-99",
+      "line2": "",
+      "city": "Mixco",
+      "state": "Guangdong",
+      "postalCode": "66987"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s028",
+    "country": "GT",
+    "nit": "81611309",
+    "legalName": "Distribuciones Zacarias Carolina Ltd.",
+    "tradeName": "Distribuciones Zacarias Carolina",
+    "email": "distribuciones@outlook.com",
+    "phone": "36308884",
+    "address": {
+      "line1": "Av. Insurgentes 31-32",
+      "line2": "",
+      "city": "Antigua",
+      "state": "San José",
+      "postalCode": "70361"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s029",
+    "country": "PA",
+    "taxIdForeign": "IUKI52VWL",
+    "legalName": "Cerinor Morales Ivan Ltd.",
+    "tradeName": "Cerinor Morales Ivan",
+    "email": "cerinormorales@empresa.pa",
+    "phone": "42310448320",
+    "address": {
+      "line1": "Zona 1 98-19",
+      "line2": "",
+      "city": "Ciudad de Panamá",
+      "state": "San Salvador",
+      "postalCode": "58071"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s030",
+    "country": "ES",
+    "taxIdForeign": "FEUTDCGBE",
+    "legalName": "Suministros Sanchez Diego S.R.L.",
+    "tradeName": "Suministros Sanchez Diego",
+    "email": "suministrossan@outlook.com",
+    "phone": "539861566633542",
+    "address": {
+      "line1": "Nanjing Rd 35-56",
+      "line2": "",
+      "city": "Barcelona",
+      "state": "Madrid",
+      "postalCode": "52567"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s031",
+    "country": "GT",
+    "nit": "78258803",
+    "legalName": "Distribuciones Ortiz Paola S.A. de C.V.",
+    "tradeName": "Distribuciones Ortiz Paola",
+    "email": "distribuciones@gmail.com",
+    "phone": "39115905",
+    "address": {
+      "line1": "Gran Vía 57-15",
+      "line2": "",
+      "city": "Guatemala",
+      "state": "San José",
+      "postalCode": "22599"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s032",
+    "country": "GT",
+    "nit": "56210338",
+    "legalName": "Ferretería Morales Alejandra Corp.",
+    "tradeName": "Ferretería Morales Alejandra",
+    "email": "ferreteríamora@gmail.com",
+    "phone": "55203023",
+    "address": {
+      "line1": "Paseo de la Reforma 9-33",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "São Paulo",
+      "postalCode": "90865"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s033",
+    "country": "MX",
+    "taxIdForeign": "H7NZ2RQ",
+    "legalName": "Importaciones Cruz Liliana S.A.",
+    "tradeName": "Importaciones Cruz Liliana",
+    "email": "importacionesc@empresa.mx",
+    "phone": "959596906459921",
+    "address": {
+      "line1": "Gran Vía 58-78",
+      "line2": "",
+      "city": "Guadalajara",
+      "state": "San Salvador",
+      "postalCode": "90093"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_33.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s034",
+    "country": "GT",
+    "nit": "80655059",
+    "legalName": "Comercial Mendez Mario Ltd.",
+    "tradeName": "Comercial Mendez Mario",
+    "email": "comercialmende@gmail.com",
+    "phone": "57541719",
+    "address": {
+      "line1": "Broadway 22-98",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "Madrid",
+      "postalCode": "79068"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s035",
+    "country": "BR",
+    "taxIdForeign": "PL0AR4S7",
+    "legalName": "Ferretería Reyes Gabriela Ltd.",
+    "tradeName": "Ferretería Reyes Gabriela",
+    "email": "ferreteríareye@empresa.br",
+    "phone": "81951345",
+    "address": {
+      "line1": "Zona 12 48-67",
+      "line2": "",
+      "city": "Rio de Janeiro",
+      "state": "Panamá",
+      "postalCode": "59611"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s036",
+    "country": "BR",
+    "taxIdForeign": "V41PDI0Z80",
+    "legalName": "Suministros Estrada Monica S.R.L.",
+    "tradeName": "Suministros Estrada Monica",
+    "email": "suministrosest@empresa.br",
+    "phone": "958624982120",
+    "address": {
+      "line1": "Calzada Roosevelt 14-38",
+      "line2": "",
+      "city": "Curitiba",
+      "state": "Francisco Morazán",
+      "postalCode": "65568"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s037",
+    "country": "BR",
+    "taxIdForeign": "DCVUDSWOHZ6",
+    "legalName": "Cerraduras Vargas Daniela Corp.",
+    "tradeName": "Cerraduras Vargas Daniela",
+    "email": "cerradurasvarg@outlook.com",
+    "phone": "1460897142",
+    "address": {
+      "line1": "Avenida Reforma 84-83",
+      "line2": "",
+      "city": "São Paulo",
+      "state": "Panamá",
+      "postalCode": "52535"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s038",
+    "country": "HN",
+    "taxIdForeign": "WXP997KQDUG",
+    "legalName": "LockTech Herrera Sergio Ltd.",
+    "tradeName": "LockTech Herrera Sergio",
+    "email": "locktechherrer@outlook.com",
+    "phone": "507792061721436",
+    "address": {
+      "line1": "Carretera a El Salvador 26-43",
+      "line2": "",
+      "city": "Tegucigalpa",
+      "state": "San Salvador",
+      "postalCode": "39666"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_38.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s039",
+    "country": "BR",
+    "taxIdForeign": "362QDT9",
+    "legalName": "Ferretería Ramirez Monica S.A.",
+    "tradeName": "Ferretería Ramirez Monica",
+    "email": "ferreteríarami@gmail.com",
+    "phone": "4200675527274",
+    "address": {
+      "line1": "Zona 12 16-60",
+      "line2": "",
+      "city": "Curitiba",
+      "state": "São Paulo",
+      "postalCode": "3235"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s040",
+    "country": "GT",
+    "nit": "54743896",
+    "legalName": "Logística Velasquez Raul S.A. de C.V.",
+    "tradeName": "Logística Velasquez Raul",
+    "email": "logísticavelas@outlook.com",
+    "phone": "54880982",
+    "address": {
+      "line1": "Avenida Reforma 92-49",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "Francisco Morazán",
+      "postalCode": "92260"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_40.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s041",
+    "country": "GT",
+    "nit": "30443222",
+    "legalName": "Comercial Lopez Beatriz Ltd.",
+    "tradeName": "Comercial Lopez Beatriz",
+    "email": "comerciallopez@empresa.gt",
+    "phone": "88812652",
+    "address": {
+      "line1": "Nanjing Rd 45-64",
+      "line2": "",
+      "city": "Guatemala",
+      "state": "Florida",
+      "postalCode": "71188"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s042",
+    "country": "SV",
+    "taxIdForeign": "1MTYJG2O5H0",
+    "legalName": "Ferretería Solis Jorge SpA",
+    "tradeName": "Ferretería Solis Jorge",
+    "email": "ferreteríasoli@outlook.com",
+    "phone": "42466182585482",
+    "address": {
+      "line1": "Boulevard Liberación 67-4",
+      "line2": "",
+      "city": "San Salvador",
+      "state": "San Salvador",
+      "postalCode": "20236"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s043",
+    "country": "US",
+    "taxIdForeign": "LKSTN76P",
+    "legalName": "Cerinor Mazariegos Edgar SpA",
+    "tradeName": "Cerinor Mazariegos Edgar",
+    "email": "cerinormazarie@gmail.com",
+    "phone": "9846583601",
+    "address": {
+      "line1": "Gran Vía 36-54",
+      "line2": "",
+      "city": "Houston",
+      "state": "São Paulo",
+      "postalCode": "77027"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_43.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s044",
+    "country": "HN",
+    "taxIdForeign": "C2US1NBII61R",
+    "legalName": "Distribuciones Rodriguez Maria S.A.",
+    "tradeName": "Distribuciones Rodriguez Maria",
+    "email": "distribuciones@outlook.com",
+    "phone": "7460544220090",
+    "address": {
+      "line1": "Zona 12 46-48",
+      "line2": "",
+      "city": "Tegucigalpa",
+      "state": "Guangdong",
+      "postalCode": "14997"
+    },
+    "category": "FERRETERIA",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s045",
+    "country": "MX",
+    "taxIdForeign": "W6BXECB",
+    "legalName": "LockTech Estrada Alejandra Corp.",
+    "tradeName": "LockTech Estrada Alejandra",
+    "email": "locktechestrad@gmail.com",
+    "phone": "7386770111584",
+    "address": {
+      "line1": "Boulevard Liberación 69-39",
+      "line2": "",
+      "city": "Monterrey",
+      "state": "Guangdong",
+      "postalCode": "35406"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s046",
+    "country": "GT",
+    "nit": "40071231",
+    "legalName": "Distribuciones Juarez Gabriela Corp.",
+    "tradeName": "Distribuciones Juarez Gabriela",
+    "email": "distribuciones@gmail.com",
+    "phone": "90175325",
+    "address": {
+      "line1": "Zona 11 16-36",
+      "line2": "",
+      "city": "Antigua",
+      "state": "São Paulo",
+      "postalCode": "23070"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s047",
+    "country": "CR",
+    "taxIdForeign": "0MP0NR7VXP",
+    "legalName": "Logística Zacarias Jose SpA",
+    "tradeName": "Logística Zacarias Jose",
+    "email": "logísticazacar@outlook.com",
+    "phone": "4923591245768",
+    "address": {
+      "line1": "Zona 18 73-73",
+      "line2": "",
+      "city": "San José",
+      "state": "São Paulo",
+      "postalCode": "85153"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s048",
+    "country": "GT",
+    "nit": "68914150",
+    "legalName": "LockTech Vargas Sergio S.R.L.",
+    "tradeName": "LockTech Vargas Sergio",
+    "email": "locktechvargas@empresa.gt",
+    "phone": "44919970",
+    "address": {
+      "line1": "Calzada Roosevelt 78-41",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "Antioquia",
+      "postalCode": "19067"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s049",
+    "country": "CN",
+    "taxIdForeign": "R6SAMXXG8",
+    "legalName": "Cerinor Mendez Monica S.R.L.",
+    "tradeName": "Cerinor Mendez Monica",
+    "email": "cerinormendezm@gmail.com",
+    "phone": "67556306989",
+    "address": {
+      "line1": "Nanjing Rd 66-91",
+      "line2": "",
+      "city": "Ningbo",
+      "state": "Florida",
+      "postalCode": "37053"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s050",
+    "country": "SV",
+    "taxIdForeign": "0LIGXPVJH9",
+    "legalName": "LockTech Navarro Claudia S.A.",
+    "tradeName": "LockTech Navarro Claudia",
+    "email": "locktechnavarr@outlook.com",
+    "phone": "13963611",
+    "address": {
+      "line1": "Avenida Reforma 25-68",
+      "line2": "",
+      "city": "San Salvador",
+      "state": "San José",
+      "postalCode": "71808"
+    },
+    "category": "FERRETERIA",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s051",
+    "country": "GT",
+    "nit": "16464914",
+    "legalName": "Importaciones Cruz Edgar S.A. de C.V.",
+    "tradeName": "Importaciones Cruz Edgar",
+    "email": "importacionesc@empresa.gt",
+    "phone": "33130792",
+    "address": {
+      "line1": "Zona 11 35-41",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "Francisco Morazán",
+      "postalCode": "1728"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s052",
+    "country": "CR",
+    "taxIdForeign": "Z6MAJW3",
+    "legalName": "Cerinor Barrios Andres Ltd.",
+    "tradeName": "Cerinor Barrios Andres",
+    "email": "cerinorbarrios@empresa.cr",
+    "phone": "654523437800",
+    "address": {
+      "line1": "Broadway 41-24",
+      "line2": "",
+      "city": "San José",
+      "state": "San José",
+      "postalCode": "83245"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s053",
+    "country": "GT",
+    "nit": "12853896",
+    "legalName": "Suministros Aguilar Miguel SpA",
+    "tradeName": "Suministros Aguilar Miguel",
+    "email": "suministrosagu@gmail.com",
+    "phone": "68123620",
+    "address": {
+      "line1": "Zona 18 89-22",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "San José",
+      "postalCode": "33160"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_53.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s054",
+    "country": "CN",
+    "taxIdForeign": "I9TD37UXBQ",
+    "legalName": "LockTech Rodriguez Ana Ltd.",
+    "tradeName": "LockTech Rodriguez Ana",
+    "email": "locktechrodrig@empresa.cn",
+    "phone": "952909011253",
+    "address": {
+      "line1": "Boulevard Liberación 68-71",
+      "line2": "",
+      "city": "Shenzhen",
+      "state": "Florida",
+      "postalCode": "44796"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s055",
+    "country": "GT",
+    "nit": "21120666",
+    "legalName": "Distribuciones Gonzalez Sofia S.R.L.",
+    "tradeName": "Distribuciones Gonzalez Sofia",
+    "email": "distribuciones@empresa.gt",
+    "phone": "49720191",
+    "address": {
+      "line1": "6a Avenida 90-27",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "Guatemala",
+      "postalCode": "18156"
+    },
+    "category": "LOGISTICA",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s056",
+    "country": "PA",
+    "taxIdForeign": "A7GOFD2YDCV",
+    "legalName": "Logística Aguilar Oscar Corp.",
+    "tradeName": "Logística Aguilar Oscar",
+    "email": "logísticaaguil@empresa.pa",
+    "phone": "3344100092",
+    "address": {
+      "line1": "Zona 12 87-39",
+      "line2": "",
+      "city": "Ciudad de Panamá",
+      "state": "São Paulo",
+      "postalCode": "28350"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s057",
+    "country": "HN",
+    "taxIdForeign": "H2S6F1P1",
+    "legalName": "Comercial Flores Jorge Corp.",
+    "tradeName": "Comercial Flores Jorge",
+    "email": "comercialflore@gmail.com",
+    "phone": "33539016350029",
+    "address": {
+      "line1": "Avenida Reforma 31-65",
+      "line2": "",
+      "city": "Tegucigalpa",
+      "state": "Antioquia",
+      "postalCode": "48419"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s058",
+    "country": "GT",
+    "nit": "89431197",
+    "legalName": "Suministros Mendez Pablo S.R.L.",
+    "tradeName": "Suministros Mendez Pablo",
+    "email": "suministrosmen@outlook.com",
+    "phone": "69316558",
+    "address": {
+      "line1": "Avenida Reforma 83-43",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "Florida",
+      "postalCode": "37405"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s059",
+    "country": "GT",
+    "nit": "84265847",
+    "legalName": "Logística Gonzalez Oscar SpA",
+    "tradeName": "Logística Gonzalez Oscar",
+    "email": "logísticagonza@empresa.gt",
+    "phone": "37801799",
+    "address": {
+      "line1": "Zona 1 20-63",
+      "line2": "",
+      "city": "Guatemala",
+      "state": "Guangdong",
+      "postalCode": "40399"
+    },
+    "category": "OTRO",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s060",
+    "country": "HN",
+    "taxIdForeign": "PW4DUK",
+    "legalName": "Cerinor Juarez Andrea Ltd.",
+    "tradeName": "Cerinor Juarez Andrea",
+    "email": "cerinorjuareza@outlook.com",
+    "phone": "207805219246753",
+    "address": {
+      "line1": "Zona 12 95-41",
+      "line2": "",
+      "city": "Tegucigalpa",
+      "state": "San José",
+      "postalCode": "75202"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s061",
+    "country": "MX",
+    "taxIdForeign": "E5X1KG1",
+    "legalName": "Cerinor Ramirez Sergio Corp.",
+    "tradeName": "Cerinor Ramirez Sergio",
+    "email": "cerinorramirez@gmail.com",
+    "phone": "79779870",
+    "address": {
+      "line1": "Carretera a El Salvador 46-89",
+      "line2": "",
+      "city": "Monterrey",
+      "state": "Florida",
+      "postalCode": "73867"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s062",
+    "country": "GT",
+    "nit": "48812395",
+    "legalName": "Cerraduras Velasquez Monica S.A. de C.V.",
+    "tradeName": "Cerraduras Velasquez Monica",
+    "email": "cerradurasvela@gmail.com",
+    "phone": "34624520",
+    "address": {
+      "line1": "Paseo de la Reforma 74-49",
+      "line2": "",
+      "city": "Mixco",
+      "state": "Antioquia",
+      "postalCode": "17740"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s063",
+    "country": "CR",
+    "taxIdForeign": "0NEMC819J",
+    "legalName": "Comercial Hernandez Daniela Corp.",
+    "tradeName": "Comercial Hernandez Daniela",
+    "email": "comercialherna@gmail.com",
+    "phone": "693994726327195",
+    "address": {
+      "line1": "Calzada Roosevelt 24-40",
+      "line2": "",
+      "city": "San José",
+      "state": "Guatemala",
+      "postalCode": "71565"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s064",
+    "country": "MX",
+    "taxIdForeign": "8Z81VWZ6997",
+    "legalName": "Logística Zacarias Andrea Corp.",
+    "tradeName": "Logística Zacarias Andrea",
+    "email": "logísticazacar@gmail.com",
+    "phone": "795899745",
+    "address": {
+      "line1": "Paseo de la Reforma 90-15",
+      "line2": "",
+      "city": "CDMX",
+      "state": "Guangdong",
+      "postalCode": "50555"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s065",
+    "country": "GT",
+    "nit": "17142998",
+    "legalName": "Importaciones Aguilar Silvia Ltd.",
+    "tradeName": "Importaciones Aguilar Silvia",
+    "email": "importacionesa@gmail.com",
+    "phone": "61110483",
+    "address": {
+      "line1": "Zona 12 21-48",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "Madrid",
+      "postalCode": "98808"
+    },
+    "category": "LOGISTICA",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s066",
+    "country": "GT",
+    "nit": "76851484",
+    "legalName": "Cerraduras Navarro Oscar S.R.L.",
+    "tradeName": "Cerraduras Navarro Oscar",
+    "email": "cerradurasnava@empresa.gt",
+    "phone": "58885379",
+    "address": {
+      "line1": "Carretera a El Salvador 17-74",
+      "line2": "",
+      "city": "Guatemala",
+      "state": "Guangdong",
+      "postalCode": "80950"
+    },
+    "category": "OTRO",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s067",
+    "country": "CO",
+    "taxIdForeign": "4QS8X35P",
+    "legalName": "Comercial Chavez Edgar SpA",
+    "tradeName": "Comercial Chavez Edgar",
+    "email": "comercialchave@outlook.com",
+    "phone": "748628684987986",
+    "address": {
+      "line1": "Zona 10 68-41",
+      "line2": "",
+      "city": "Cali",
+      "state": "Guatemala",
+      "postalCode": "4229"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s068",
+    "country": "US",
+    "taxIdForeign": "0NX8W02D1AKW",
+    "legalName": "Cerinor Reyes Andres Ltd.",
+    "tradeName": "Cerinor Reyes Andres",
+    "email": "cerinorreyesan@gmail.com",
+    "phone": "79464184",
+    "address": {
+      "line1": "Zona 10 99-13",
+      "line2": "",
+      "city": "Miami",
+      "state": "Florida",
+      "postalCode": "56449"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s069",
+    "country": "HN",
+    "taxIdForeign": "RFD542IVEAT",
+    "legalName": "Comercial Gonzalez Hugo S.A.",
+    "tradeName": "Comercial Gonzalez Hugo",
+    "email": "comercialgonza@empresa.hn",
+    "phone": "380079451",
+    "address": {
+      "line1": "Gran Vía 15-10",
+      "line2": "",
+      "city": "Tegucigalpa",
+      "state": "San Salvador",
+      "postalCode": "20692"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_69.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s070",
+    "country": "CN",
+    "taxIdForeign": "U9YCJX",
+    "legalName": "Distribuciones Campos Silvia S.R.L.",
+    "tradeName": "Distribuciones Campos Silvia",
+    "email": "distribuciones@outlook.com",
+    "phone": "91310928833",
+    "address": {
+      "line1": "Zona 18 25-76",
+      "line2": "",
+      "city": "Shenzhen",
+      "state": "San Salvador",
+      "postalCode": "13600"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s071",
+    "country": "GT",
+    "nit": "93721540",
+    "legalName": "Cerinor Martinez Liliana S.R.L.",
+    "tradeName": "Cerinor Martinez Liliana",
+    "email": "cerinormartine@outlook.com",
+    "phone": "97575457",
+    "address": {
+      "line1": "Zona 18 14-71",
+      "line2": "",
+      "city": "Guatemala",
+      "state": "Madrid",
+      "postalCode": "62195"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s072",
+    "country": "GT",
+    "nit": "18490216",
+    "legalName": "Comercial Vasquez Ivan SpA",
+    "tradeName": "Comercial Vasquez Ivan",
+    "email": "comercialvasqu@empresa.gt",
+    "phone": "40879267",
+    "address": {
+      "line1": "Broadway 84-4",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "Panamá",
+      "postalCode": "55847"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s073",
+    "country": "CO",
+    "taxIdForeign": "ZP4AL37MCNW3",
+    "legalName": "Importaciones Juarez Maria Corp.",
+    "tradeName": "Importaciones Juarez Maria",
+    "email": "importacionesj@empresa.co",
+    "phone": "83896908",
+    "address": {
+      "line1": "Zona 12 32-39",
+      "line2": "",
+      "city": "Medellín",
+      "state": "Panamá",
+      "postalCode": "3688"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s074",
+    "country": "GT",
+    "nit": "59178681",
+    "legalName": "LockTech Solis Andrea S.R.L.",
+    "tradeName": "LockTech Solis Andrea",
+    "email": "locktechsolisa@outlook.com",
+    "phone": "80326539",
+    "address": {
+      "line1": "Av. Paulista 99-24",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "Florida",
+      "postalCode": "93772"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s075",
+    "country": "BR",
+    "taxIdForeign": "JWZ0Q8OG9",
+    "legalName": "LockTech Martinez Raul Ltd.",
+    "tradeName": "LockTech Martinez Raul",
+    "email": "locktechmartin@gmail.com",
+    "phone": "5788619600825",
+    "address": {
+      "line1": "Gran Vía 16-30",
+      "line2": "",
+      "city": "Rio de Janeiro",
+      "state": "San Salvador",
+      "postalCode": "7926"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s076",
+    "country": "GT",
+    "nit": "30699079",
+    "legalName": "Importaciones Jimenez Ana S.A. de C.V.",
+    "tradeName": "Importaciones Jimenez Ana",
+    "email": "importacionesj@empresa.gt",
+    "phone": "96477020",
+    "address": {
+      "line1": "Boulevard Liberación 29-63",
+      "line2": "",
+      "city": "Antigua",
+      "state": "Guangdong",
+      "postalCode": "9384"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s077",
+    "country": "HN",
+    "taxIdForeign": "LIIBM477WA",
+    "legalName": "Distribuciones Zacarias Alejandra SpA",
+    "tradeName": "Distribuciones Zacarias Alejandra",
+    "email": "distribuciones@outlook.com",
+    "phone": "110288583",
+    "address": {
+      "line1": "Broadway 43-97",
+      "line2": "",
+      "city": "Tegucigalpa",
+      "state": "San Salvador",
+      "postalCode": "74568"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s078",
+    "country": "ES",
+    "taxIdForeign": "5FESZIT",
+    "legalName": "Ferretería Mazariegos Andres S.R.L.",
+    "tradeName": "Ferretería Mazariegos Andres",
+    "email": "ferreteríamaza@outlook.com",
+    "phone": "57557518686",
+    "address": {
+      "line1": "Av. Paulista 47-99",
+      "line2": "",
+      "city": "Barcelona",
+      "state": "Guangdong",
+      "postalCode": "63563"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_78.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s079",
+    "country": "CN",
+    "taxIdForeign": "27ANF817MFAL",
+    "legalName": "Cerinor Reyes Silvia S.A.",
+    "tradeName": "Cerinor Reyes Silvia",
+    "email": "cerinorreyessi@gmail.com",
+    "phone": "9692672980",
+    "address": {
+      "line1": "Zona 12 22-64",
+      "line2": "",
+      "city": "Shenzhen",
+      "state": "Guangdong",
+      "postalCode": "88137"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s080",
+    "country": "GT",
+    "nit": "44627469",
+    "legalName": "Suministros Perez Beatriz SpA",
+    "tradeName": "Suministros Perez Beatriz",
+    "email": "suministrosper@outlook.com",
+    "phone": "39800668",
+    "address": {
+      "line1": "Av. Paulista 52-62",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "Panamá",
+      "postalCode": "1598"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_80.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s081",
+    "country": "GT",
+    "nit": "91395690",
+    "legalName": "LockTech Vargas Daniela S.A. de C.V.",
+    "tradeName": "LockTech Vargas Daniela",
+    "email": "locktechvargas@gmail.com",
+    "phone": "58893213",
+    "address": {
+      "line1": "Carretera a El Salvador 74-62",
+      "line2": "",
+      "city": "Guatemala",
+      "state": "Guangdong",
+      "postalCode": "42148"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s082",
+    "country": "GT",
+    "nit": "54417563",
+    "legalName": "Suministros Morales Ana Corp.",
+    "tradeName": "Suministros Morales Ana",
+    "email": "suministrosmor@outlook.com",
+    "phone": "70716472",
+    "address": {
+      "line1": "Av. Insurgentes 47-34",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "Guangdong",
+      "postalCode": "21990"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_82.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s083",
+    "country": "GT",
+    "nit": "29440890",
+    "legalName": "Comercial Flores Hugo SpA",
+    "tradeName": "Comercial Flores Hugo",
+    "email": "comercialflore@outlook.com",
+    "phone": "52010091",
+    "address": {
+      "line1": "Carretera a El Salvador 31-69",
+      "line2": "",
+      "city": "Mixco",
+      "state": "Florida",
+      "postalCode": "59065"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_83.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s084",
+    "country": "GT",
+    "nit": "99472718",
+    "legalName": "Cerinor Mazariegos Manuel Corp.",
+    "tradeName": "Cerinor Mazariegos Manuel",
+    "email": "cerinormazarie@empresa.gt",
+    "phone": "85527008",
+    "address": {
+      "line1": "6a Avenida 38-18",
+      "line2": "",
+      "city": "Mixco",
+      "state": "San José",
+      "postalCode": "70135"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s085",
+    "country": "PA",
+    "taxIdForeign": "TBWVDMMIXU9",
+    "legalName": "Distribuciones Solis Raul S.A.",
+    "tradeName": "Distribuciones Solis Raul",
+    "email": "distribuciones@empresa.pa",
+    "phone": "944706091386354",
+    "address": {
+      "line1": "Carretera a El Salvador 89-26",
+      "line2": "",
+      "city": "Ciudad de Panamá",
+      "state": "Florida",
+      "postalCode": "38188"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s086",
+    "country": "CO",
+    "taxIdForeign": "0A4GEHX",
+    "legalName": "Suministros Rodriguez Claudia Corp.",
+    "tradeName": "Suministros Rodriguez Claudia",
+    "email": "suministrosrod@outlook.com",
+    "phone": "911194090511",
+    "address": {
+      "line1": "Avenida Reforma 54-48",
+      "line2": "",
+      "city": "Bogotá",
+      "state": "Antioquia",
+      "postalCode": "62455"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s087",
+    "country": "GT",
+    "nit": "72115842",
+    "legalName": "Cerinor Mazariegos Gabriela S.R.L.",
+    "tradeName": "Cerinor Mazariegos Gabriela",
+    "email": "cerinormazarie@empresa.gt",
+    "phone": "42364089",
+    "address": {
+      "line1": "Paseo de la Reforma 19-71",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "San José",
+      "postalCode": "21713"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_87.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s088",
+    "country": "GT",
+    "nit": "79158420",
+    "legalName": "Cerinor Gonzalez Silvia Corp.",
+    "tradeName": "Cerinor Gonzalez Silvia",
+    "email": "cerinorgonzale@gmail.com",
+    "phone": "62549659",
+    "address": {
+      "line1": "Carretera a El Salvador 46-61",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "Francisco Morazán",
+      "postalCode": "90478"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s089",
+    "country": "PA",
+    "taxIdForeign": "MBYL7KUFMRD",
+    "legalName": "Logística Gonzalez Mario Corp.",
+    "tradeName": "Logística Gonzalez Mario",
+    "email": "logísticagonza@outlook.com",
+    "phone": "94776478305120",
+    "address": {
+      "line1": "6a Avenida 6-20",
+      "line2": "",
+      "city": "Ciudad de Panamá",
+      "state": "Guangdong",
+      "postalCode": "94374"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s090",
+    "country": "GT",
+    "nit": "42809389",
+    "legalName": "Comercial Rodriguez Hugo Corp.",
+    "tradeName": "Comercial Rodriguez Hugo",
+    "email": "comercialrodri@empresa.gt",
+    "phone": "56078201",
+    "address": {
+      "line1": "Avenida Reforma 97-83",
+      "line2": "",
+      "city": "Antigua",
+      "state": "Florida",
+      "postalCode": "26494"
+    },
+    "category": "LOGISTICA",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s091",
+    "country": "BR",
+    "taxIdForeign": "983ADR3GW6B3",
+    "legalName": "Cerraduras Pineda Andrea S.A. de C.V.",
+    "tradeName": "Cerraduras Pineda Andrea",
+    "email": "cerraduraspine@gmail.com",
+    "phone": "651417733",
+    "address": {
+      "line1": "Paseo de la Reforma 5-22",
+      "line2": "",
+      "city": "São Paulo",
+      "state": "Panamá",
+      "postalCode": "98543"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s092",
+    "country": "GT",
+    "nit": "52596030",
+    "legalName": "Cerinor Jimenez Oscar Ltd.",
+    "tradeName": "Cerinor Jimenez Oscar",
+    "email": "cerinorjimenez@empresa.gt",
+    "phone": "83150292",
+    "address": {
+      "line1": "Av. Paulista 9-30",
+      "line2": "",
+      "city": "Guatemala",
+      "state": "Francisco Morazán",
+      "postalCode": "98119"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s093",
+    "country": "GT",
+    "nit": "51302264",
+    "legalName": "Cerinor Gonzalez Veronica Ltd.",
+    "tradeName": "Cerinor Gonzalez Veronica",
+    "email": "cerinorgonzale@outlook.com",
+    "phone": "37689791",
+    "address": {
+      "line1": "Carretera a El Salvador 98-35",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "Guatemala",
+      "postalCode": "24017"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s094",
+    "country": "CO",
+    "taxIdForeign": "I8TSMP6",
+    "legalName": "Cerinor Ramirez Juan Corp.",
+    "tradeName": "Cerinor Ramirez Juan",
+    "email": "cerinorramirez@outlook.com",
+    "phone": "202277362931983",
+    "address": {
+      "line1": "Zona 1 49-12",
+      "line2": "",
+      "city": "Bogotá",
+      "state": "Florida",
+      "postalCode": "19753"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s095",
+    "country": "GT",
+    "nit": "18501076",
+    "legalName": "Ferretería Alvarado Sofia SpA",
+    "tradeName": "Ferretería Alvarado Sofia",
+    "email": "ferreteríaalva@empresa.gt",
+    "phone": "85211913",
+    "address": {
+      "line1": "Carretera a El Salvador 5-73",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "Panamá",
+      "postalCode": "62708"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s096",
+    "country": "GT",
+    "nit": "85518882",
+    "legalName": "LockTech Garcia Jose Corp.",
+    "tradeName": "LockTech Garcia Jose",
+    "email": "locktechgarcia@gmail.com",
+    "phone": "38050248",
+    "address": {
+      "line1": "Zona 12 15-58",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "Francisco Morazán",
+      "postalCode": "11256"
+    },
+    "category": "LOGISTICA",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s097",
+    "country": "CN",
+    "taxIdForeign": "EI84JORDRRA0",
+    "legalName": "Comercial Rojas Sergio S.A. de C.V.",
+    "tradeName": "Comercial Rojas Sergio",
+    "email": "comercialrojas@outlook.com",
+    "phone": "72609026201",
+    "address": {
+      "line1": "Zona 11 48-4",
+      "line2": "",
+      "city": "Ningbo",
+      "state": "Madrid",
+      "postalCode": "2370"
+    },
+    "category": "FERRETERIA",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_97.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s098",
+    "country": "ES",
+    "taxIdForeign": "8XNG9B4032E",
+    "legalName": "Suministros Torres Fernando SpA",
+    "tradeName": "Suministros Torres Fernando",
+    "email": "suministrostor@empresa.es",
+    "phone": "546590529167",
+    "address": {
+      "line1": "Gran Vía 71-34",
+      "line2": "",
+      "city": "Barcelona",
+      "state": "São Paulo",
+      "postalCode": "94182"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s099",
+    "country": "GT",
+    "nit": "92525180",
+    "legalName": "Cerinor Escobar Manuel S.R.L.",
+    "tradeName": "Cerinor Escobar Manuel",
+    "email": "cerinorescobar@gmail.com",
+    "phone": "55467520",
+    "address": {
+      "line1": "Boulevard Liberación 19-99",
+      "line2": "",
+      "city": "Guatemala",
+      "state": "São Paulo",
+      "postalCode": "81424"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s100",
+    "country": "BR",
+    "taxIdForeign": "OGEIQQVWNFC",
+    "legalName": "Logística Juarez Oscar Ltd.",
+    "tradeName": "Logística Juarez Oscar",
+    "email": "logísticajuare@empresa.br",
+    "phone": "7473064743499",
+    "address": {
+      "line1": "Av. Paulista 81-39",
+      "line2": "",
+      "city": "São Paulo",
+      "state": "Guatemala",
+      "postalCode": "89862"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_100.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s101",
+    "country": "CN",
+    "taxIdForeign": "GXU3BGG28O",
+    "legalName": "LockTech Torres Silvia SpA",
+    "tradeName": "LockTech Torres Silvia",
+    "email": "locktechtorres@empresa.cn",
+    "phone": "5743529383234",
+    "address": {
+      "line1": "Zona 1 62-10",
+      "line2": "",
+      "city": "Ningbo",
+      "state": "Florida",
+      "postalCode": "60693"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s102",
+    "country": "GT",
+    "nit": "42113551",
+    "legalName": "Cerinor Estrada Rosa Ltd.",
+    "tradeName": "Cerinor Estrada Rosa",
+    "email": "cerinorestrada@gmail.com",
+    "phone": "72898712",
+    "address": {
+      "line1": "Zona 1 96-44",
+      "line2": "",
+      "city": "Antigua",
+      "state": "Francisco Morazán",
+      "postalCode": "37207"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s103",
+    "country": "HN",
+    "taxIdForeign": "HH5O1D",
+    "legalName": "Cerraduras Sanchez Rosa S.A.",
+    "tradeName": "Cerraduras Sanchez Rosa",
+    "email": "cerradurassanc@empresa.hn",
+    "phone": "83003214013",
+    "address": {
+      "line1": "Zona 18 11-97",
+      "line2": "",
+      "city": "Tegucigalpa",
+      "state": "São Paulo",
+      "postalCode": "28303"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s104",
+    "country": "HN",
+    "taxIdForeign": "DXN5V60I0",
+    "legalName": "Logística Hernandez Miguel SpA",
+    "tradeName": "Logística Hernandez Miguel",
+    "email": "logísticaherna@gmail.com",
+    "phone": "821429150390741",
+    "address": {
+      "line1": "Av. Paulista 93-8",
+      "line2": "",
+      "city": "Tegucigalpa",
+      "state": "Panamá",
+      "postalCode": "59740"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s105",
+    "country": "US",
+    "taxIdForeign": "2E67QUR",
+    "legalName": "Comercial Reyes Rosa S.A.",
+    "tradeName": "Comercial Reyes Rosa",
+    "email": "comercialreyes@gmail.com",
+    "phone": "60274996",
+    "address": {
+      "line1": "Zona 18 10-61",
+      "line2": "",
+      "city": "Houston",
+      "state": "Panamá",
+      "postalCode": "39566"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s106",
+    "country": "GT",
+    "nit": "16394708",
+    "legalName": "LockTech Morales Ana SpA",
+    "tradeName": "LockTech Morales Ana",
+    "email": "locktechmorale@gmail.com",
+    "phone": "99010741",
+    "address": {
+      "line1": "Zona 10 52-54",
+      "line2": "",
+      "city": "Antigua",
+      "state": "Guangdong",
+      "postalCode": "65947"
+    },
+    "category": "OTRO",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s107",
+    "country": "CN",
+    "taxIdForeign": "6A3PSL",
+    "legalName": "Ferretería Flores Miguel SpA",
+    "tradeName": "Ferretería Flores Miguel",
+    "email": "ferreteríaflor@outlook.com",
+    "phone": "86420491",
+    "address": {
+      "line1": "Zona 12 74-75",
+      "line2": "",
+      "city": "Shanghai",
+      "state": "Guatemala",
+      "postalCode": "81046"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s108",
+    "country": "GT",
+    "nit": "34844925",
+    "legalName": "LockTech Morales Maria S.A.",
+    "tradeName": "LockTech Morales Maria",
+    "email": "locktechmorale@empresa.gt",
+    "phone": "83593060",
+    "address": {
+      "line1": "Zona 11 99-11",
+      "line2": "",
+      "city": "Guatemala",
+      "state": "Antioquia",
+      "postalCode": "4445"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s109",
+    "country": "ES",
+    "taxIdForeign": "68MJVM3ANIB4",
+    "legalName": "Ferretería Vargas Carlos S.R.L.",
+    "tradeName": "Ferretería Vargas Carlos",
+    "email": "ferreteríavarg@outlook.com",
+    "phone": "6690737834",
+    "address": {
+      "line1": "Avenida Reforma 42-54",
+      "line2": "",
+      "city": "Valencia",
+      "state": "São Paulo",
+      "postalCode": "41329"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s110",
+    "country": "GT",
+    "nit": "14107155",
+    "legalName": "Suministros Herrera Oscar S.R.L.",
+    "tradeName": "Suministros Herrera Oscar",
+    "email": "suministrosher@outlook.com",
+    "phone": "33174947",
+    "address": {
+      "line1": "Calzada Roosevelt 71-39",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "Francisco Morazán",
+      "postalCode": "57301"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_110.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s111",
+    "country": "GT",
+    "nit": "26623221",
+    "legalName": "LockTech Gonzalez Mario Ltd.",
+    "tradeName": "LockTech Gonzalez Mario",
+    "email": "locktechgonzal@gmail.com",
+    "phone": "46357478",
+    "address": {
+      "line1": "Calzada Roosevelt 87-60",
+      "line2": "",
+      "city": "Antigua",
+      "state": "San José",
+      "postalCode": "99250"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s112",
+    "country": "GT",
+    "nit": "11604470",
+    "legalName": "Ferretería Fuentes Claudia S.A. de C.V.",
+    "tradeName": "Ferretería Fuentes Claudia",
+    "email": "ferreteríafuen@gmail.com",
+    "phone": "80970797",
+    "address": {
+      "line1": "Zona 12 5-94",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "Francisco Morazán",
+      "postalCode": "73334"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s113",
+    "country": "HN",
+    "taxIdForeign": "CDQFA2QKST4",
+    "legalName": "Suministros Mazariegos Fernando SpA",
+    "tradeName": "Suministros Mazariegos Fernando",
+    "email": "suministrosmaz@empresa.hn",
+    "phone": "989449498563",
+    "address": {
+      "line1": "Zona 11 85-12",
+      "line2": "",
+      "city": "Tegucigalpa",
+      "state": "Guatemala",
+      "postalCode": "99970"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s114",
+    "country": "PA",
+    "taxIdForeign": "XXRVGTSWH37",
+    "legalName": "Comercial Estrada Patricia Ltd.",
+    "tradeName": "Comercial Estrada Patricia",
+    "email": "comercialestra@outlook.com",
+    "phone": "685091947",
+    "address": {
+      "line1": "Gran Vía 41-54",
+      "line2": "",
+      "city": "Ciudad de Panamá",
+      "state": "San Salvador",
+      "postalCode": "30109"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s115",
+    "country": "GT",
+    "nit": "17868662",
+    "legalName": "Distribuciones Ortiz Oscar S.A. de C.V.",
+    "tradeName": "Distribuciones Ortiz Oscar",
+    "email": "distribuciones@empresa.gt",
+    "phone": "92327113",
+    "address": {
+      "line1": "Zona 12 86-26",
+      "line2": "",
+      "city": "Guatemala",
+      "state": "San Salvador",
+      "postalCode": "13856"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s116",
+    "country": "GT",
+    "nit": "38645422",
+    "legalName": "Cerinor Ramirez Veronica SpA",
+    "tradeName": "Cerinor Ramirez Veronica",
+    "email": "cerinorramirez@outlook.com",
+    "phone": "62171059",
+    "address": {
+      "line1": "Gran Vía 98-43",
+      "line2": "",
+      "city": "Mixco",
+      "state": "Florida",
+      "postalCode": "14874"
+    },
+    "category": "LOGISTICA",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s117",
+    "country": "ES",
+    "taxIdForeign": "4S8SSEIMTUR3",
+    "legalName": "Suministros Sanchez Carolina Corp.",
+    "tradeName": "Suministros Sanchez Carolina",
+    "email": "suministrossan@empresa.es",
+    "phone": "982247211223263",
+    "address": {
+      "line1": "Nanjing Rd 72-98",
+      "line2": "",
+      "city": "Barcelona",
+      "state": "Madrid",
+      "postalCode": "46031"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_117.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s118",
+    "country": "GT",
+    "nit": "14216951",
+    "legalName": "Cerinor Cruz Daniela SpA",
+    "tradeName": "Cerinor Cruz Daniela",
+    "email": "cerinorcruzdan@empresa.gt",
+    "phone": "30999073",
+    "address": {
+      "line1": "Gran Vía 64-14",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "Guatemala",
+      "postalCode": "73680"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s119",
+    "country": "CR",
+    "taxIdForeign": "SZ11SXHG",
+    "legalName": "Cerraduras Martinez Monica S.A. de C.V.",
+    "tradeName": "Cerraduras Martinez Monica",
+    "email": "cerradurasmart@empresa.cr",
+    "phone": "6523658728137",
+    "address": {
+      "line1": "Zona 1 77-63",
+      "line2": "",
+      "city": "San José",
+      "state": "Panamá",
+      "postalCode": "76513"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_119.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s120",
+    "country": "PA",
+    "taxIdForeign": "CPMQIK5Y2PF",
+    "legalName": "Ferretería Alvarado Diego Ltd.",
+    "tradeName": "Ferretería Alvarado Diego",
+    "email": "ferreteríaalva@gmail.com",
+    "phone": "714342790713178",
+    "address": {
+      "line1": "Paseo de la Reforma 73-18",
+      "line2": "",
+      "city": "Ciudad de Panamá",
+      "state": "Panamá",
+      "postalCode": "82116"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_120.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s121",
+    "country": "GT",
+    "nit": "57061976",
+    "legalName": "Comercial Chavez Ricardo SpA",
+    "tradeName": "Comercial Chavez Ricardo",
+    "email": "comercialchave@gmail.com",
+    "phone": "98191199",
+    "address": {
+      "line1": "Calzada Roosevelt 66-95",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "Francisco Morazán",
+      "postalCode": "54688"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s122",
+    "country": "ES",
+    "taxIdForeign": "7E6JW61N8",
+    "legalName": "LockTech Santos Claudia Ltd.",
+    "tradeName": "LockTech Santos Claudia",
+    "email": "locktechsantos@empresa.es",
+    "phone": "793262789",
+    "address": {
+      "line1": "Carretera a El Salvador 33-72",
+      "line2": "",
+      "city": "Valencia",
+      "state": "São Paulo",
+      "postalCode": "51352"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_122.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s123",
+    "country": "US",
+    "taxIdForeign": "O07U7UC59",
+    "legalName": "Cerraduras Sanchez Edgar SpA",
+    "tradeName": "Cerraduras Sanchez Edgar",
+    "email": "cerradurassanc@outlook.com",
+    "phone": "995403633717172",
+    "address": {
+      "line1": "6a Avenida 84-26",
+      "line2": "",
+      "city": "Los Angeles",
+      "state": "Guangdong",
+      "postalCode": "83975"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_123.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s124",
+    "country": "ES",
+    "taxIdForeign": "3293JA",
+    "legalName": "Logística Vargas Carlos Ltd.",
+    "tradeName": "Logística Vargas Carlos",
+    "email": "logísticavarga@empresa.es",
+    "phone": "492906330648848",
+    "address": {
+      "line1": "Zona 10 36-22",
+      "line2": "",
+      "city": "Barcelona",
+      "state": "Francisco Morazán",
+      "postalCode": "62383"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s125",
+    "country": "CN",
+    "taxIdForeign": "P8V5GZS6RQ",
+    "legalName": "Ferretería Torres Paola SpA",
+    "tradeName": "Ferretería Torres Paola",
+    "email": "ferreteríatorr@outlook.com",
+    "phone": "56182742244",
+    "address": {
+      "line1": "Paseo de la Reforma 7-22",
+      "line2": "",
+      "city": "Ningbo",
+      "state": "São Paulo",
+      "postalCode": "61791"
+    },
+    "category": "MATERIALES",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s126",
+    "country": "ES",
+    "taxIdForeign": "8P32XMQ",
+    "legalName": "Cerraduras Vargas Patricia Corp.",
+    "tradeName": "Cerraduras Vargas Patricia",
+    "email": "cerradurasvarg@gmail.com",
+    "phone": "71840600512105",
+    "address": {
+      "line1": "Paseo de la Reforma 27-49",
+      "line2": "",
+      "city": "Barcelona",
+      "state": "Guatemala",
+      "postalCode": "95498"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s127",
+    "country": "SV",
+    "taxIdForeign": "74VY2ZIOP67F",
+    "legalName": "Cerinor Barrios Rosa S.A.",
+    "tradeName": "Cerinor Barrios Rosa",
+    "email": "cerinorbarrios@outlook.com",
+    "phone": "56707102433596",
+    "address": {
+      "line1": "Av. Paulista 75-57",
+      "line2": "",
+      "city": "San Salvador",
+      "state": "São Paulo",
+      "postalCode": "25510"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s128",
+    "country": "US",
+    "taxIdForeign": "COEVBI3ZMTFY",
+    "legalName": "Comercial Molina Juan S.A.",
+    "tradeName": "Comercial Molina Juan",
+    "email": "comercialmolin@outlook.com",
+    "phone": "96737514854797",
+    "address": {
+      "line1": "Gran Vía 92-30",
+      "line2": "",
+      "city": "Los Angeles",
+      "state": "Guangdong",
+      "postalCode": "80031"
+    },
+    "category": "LOGISTICA",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_128.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s129",
+    "country": "HN",
+    "taxIdForeign": "CQKLILI",
+    "legalName": "Cerinor Estrada Monica S.A.",
+    "tradeName": "Cerinor Estrada Monica",
+    "email": "cerinorestrada@empresa.hn",
+    "phone": "80299894736857",
+    "address": {
+      "line1": "Avenida Reforma 99-79",
+      "line2": "",
+      "city": "Tegucigalpa",
+      "state": "Guatemala",
+      "postalCode": "51366"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_129.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s130",
+    "country": "GT",
+    "nit": "46754923",
+    "legalName": "Cerinor Chavez Rosa S.R.L.",
+    "tradeName": "Cerinor Chavez Rosa",
+    "email": "cerinorchavezr@outlook.com",
+    "phone": "41263026",
+    "address": {
+      "line1": "Av. Insurgentes 52-45",
+      "line2": "",
+      "city": "Guatemala",
+      "state": "Antioquia",
+      "postalCode": "48272"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s131",
+    "country": "CR",
+    "taxIdForeign": "O9VBSQG",
+    "legalName": "Importaciones Vasquez Luis S.A. de C.V.",
+    "tradeName": "Importaciones Vasquez Luis",
+    "email": "importacionesv@empresa.cr",
+    "phone": "39816734634628",
+    "address": {
+      "line1": "Zona 11 52-63",
+      "line2": "",
+      "city": "San José",
+      "state": "San Salvador",
+      "postalCode": "44408"
+    },
+    "category": "OTRO",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_131.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s132",
+    "country": "MX",
+    "taxIdForeign": "ZT9EJGU",
+    "legalName": "Suministros Rodriguez Diego S.R.L.",
+    "tradeName": "Suministros Rodriguez Diego",
+    "email": "suministrosrod@outlook.com",
+    "phone": "172816787055",
+    "address": {
+      "line1": "Av. Paulista 91-45",
+      "line2": "",
+      "city": "CDMX",
+      "state": "San José",
+      "postalCode": "8417"
+    },
+    "category": "MATERIALES",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s133",
+    "country": "GT",
+    "nit": "28685241",
+    "legalName": "Comercial Pineda Luis Ltd.",
+    "tradeName": "Comercial Pineda Luis",
+    "email": "comercialpined@empresa.gt",
+    "phone": "31440039",
+    "address": {
+      "line1": "6a Avenida 8-31",
+      "line2": "",
+      "city": "Guatemala",
+      "state": "Guangdong",
+      "postalCode": "3230"
+    },
+    "category": "LOGISTICA",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s134",
+    "country": "GT",
+    "nit": "63759639",
+    "legalName": "Comercial Sanchez Hugo Corp.",
+    "tradeName": "Comercial Sanchez Hugo",
+    "email": "comercialsanch@outlook.com",
+    "phone": "64338066",
+    "address": {
+      "line1": "Zona 18 39-18",
+      "line2": "",
+      "city": "Antigua",
+      "state": "São Paulo",
+      "postalCode": "96465"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s135",
+    "country": "HN",
+    "taxIdForeign": "CPLAB7NV9",
+    "legalName": "Importaciones Ortiz Mario S.A.",
+    "tradeName": "Importaciones Ortiz Mario",
+    "email": "importacioneso@empresa.hn",
+    "phone": "6960761668126",
+    "address": {
+      "line1": "Zona 12 69-3",
+      "line2": "",
+      "city": "Tegucigalpa",
+      "state": "Madrid",
+      "postalCode": "62680"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s136",
+    "country": "BR",
+    "taxIdForeign": "6WRDHI92B1NP",
+    "legalName": "Comercial Barrios Jorge S.R.L.",
+    "tradeName": "Comercial Barrios Jorge",
+    "email": "comercialbarri@empresa.br",
+    "phone": "750598280099",
+    "address": {
+      "line1": "Av. Insurgentes 85-82",
+      "line2": "",
+      "city": "Rio de Janeiro",
+      "state": "Antioquia",
+      "postalCode": "27855"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s137",
+    "country": "CR",
+    "taxIdForeign": "U5S44SJN",
+    "legalName": "Logística Gonzalez Diego S.A. de C.V.",
+    "tradeName": "Logística Gonzalez Diego",
+    "email": "logísticagonza@gmail.com",
+    "phone": "627419121772715",
+    "address": {
+      "line1": "Avenida Reforma 23-51",
+      "line2": "",
+      "city": "San José",
+      "state": "Guangdong",
+      "postalCode": "48571"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s138",
+    "country": "GT",
+    "nit": "50754948",
+    "legalName": "Suministros Ramirez Jorge Ltd.",
+    "tradeName": "Suministros Ramirez Jorge",
+    "email": "suministrosram@outlook.com",
+    "phone": "97315944",
+    "address": {
+      "line1": "Boulevard Liberación 25-60",
+      "line2": "",
+      "city": "Antigua",
+      "state": "San Salvador",
+      "postalCode": "5715"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s139",
+    "country": "ES",
+    "taxIdForeign": "CHRMBLR8EGDA",
+    "legalName": "LockTech Gomez Jorge SpA",
+    "tradeName": "LockTech Gomez Jorge",
+    "email": "locktechgomezj@gmail.com",
+    "phone": "75547441961660",
+    "address": {
+      "line1": "Av. Paulista 8-22",
+      "line2": "",
+      "city": "Valencia",
+      "state": "São Paulo",
+      "postalCode": "78954"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s140",
+    "country": "CN",
+    "taxIdForeign": "OVDG1RUUO",
+    "legalName": "Suministros Torres Veronica S.A.",
+    "tradeName": "Suministros Torres Veronica",
+    "email": "suministrostor@empresa.cn",
+    "phone": "2630673670430",
+    "address": {
+      "line1": "Zona 10 41-14",
+      "line2": "",
+      "city": "Shenzhen",
+      "state": "Panamá",
+      "postalCode": "93797"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s141",
+    "country": "PA",
+    "taxIdForeign": "CIOZA9MDAZ",
+    "legalName": "LockTech Sanchez Liliana S.R.L.",
+    "tradeName": "LockTech Sanchez Liliana",
+    "email": "locktechsanche@outlook.com",
+    "phone": "7686807969692",
+    "address": {
+      "line1": "Paseo de la Reforma 10-27",
+      "line2": "",
+      "city": "Ciudad de Panamá",
+      "state": "Guangdong",
+      "postalCode": "47885"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s142",
+    "country": "GT",
+    "nit": "47443007",
+    "legalName": "Logística Jimenez Edgar Ltd.",
+    "tradeName": "Logística Jimenez Edgar",
+    "email": "logísticajimen@outlook.com",
+    "phone": "32978610",
+    "address": {
+      "line1": "Avenida Reforma 93-37",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "San José",
+      "postalCode": "55489"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s143",
+    "country": "CR",
+    "taxIdForeign": "RXVEQBGM",
+    "legalName": "LockTech Alvarado Silvia SpA",
+    "tradeName": "LockTech Alvarado Silvia",
+    "email": "locktechalvara@outlook.com",
+    "phone": "935163321815095",
+    "address": {
+      "line1": "Carretera a El Salvador 12-67",
+      "line2": "",
+      "city": "San José",
+      "state": "Florida",
+      "postalCode": "61042"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_143.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s144",
+    "country": "GT",
+    "nit": "52654345",
+    "legalName": "Cerinor Fuentes Ricardo SpA",
+    "tradeName": "Cerinor Fuentes Ricardo",
+    "email": "cerinorfuentes@outlook.com",
+    "phone": "85703305",
+    "address": {
+      "line1": "Zona 12 46-76",
+      "line2": "",
+      "city": "Antigua",
+      "state": "Florida",
+      "postalCode": "28682"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s145",
+    "country": "SV",
+    "taxIdForeign": "1ZJPVPDXGH",
+    "legalName": "Comercial Alvarado Pedro SpA",
+    "tradeName": "Comercial Alvarado Pedro",
+    "email": "comercialalvar@empresa.sv",
+    "phone": "6889417044",
+    "address": {
+      "line1": "Carretera a El Salvador 40-61",
+      "line2": "",
+      "city": "San Salvador",
+      "state": "Panamá",
+      "postalCode": "65232"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s146",
+    "country": "GT",
+    "nit": "41295361",
+    "legalName": "LockTech Juarez Claudia SpA",
+    "tradeName": "LockTech Juarez Claudia",
+    "email": "locktechjuarez@gmail.com",
+    "phone": "58049709",
+    "address": {
+      "line1": "Av. Insurgentes 85-51",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "Florida",
+      "postalCode": "86053"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s147",
+    "country": "GT",
+    "nit": "50623031",
+    "legalName": "Suministros Barrios Gabriela S.A. de C.V.",
+    "tradeName": "Suministros Barrios Gabriela",
+    "email": "suministrosbar@gmail.com",
+    "phone": "58277180",
+    "address": {
+      "line1": "Nanjing Rd 56-60",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "Panamá",
+      "postalCode": "4065"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s148",
+    "country": "GT",
+    "nit": "72882491",
+    "legalName": "Cerinor Zacarias Gabriela S.R.L.",
+    "tradeName": "Cerinor Zacarias Gabriela",
+    "email": "cerinorzacaria@outlook.com",
+    "phone": "63889722",
+    "address": {
+      "line1": "Zona 18 95-82",
+      "line2": "",
+      "city": "Guatemala",
+      "state": "Madrid",
+      "postalCode": "97340"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s149",
+    "country": "CN",
+    "taxIdForeign": "EYI40QGC",
+    "legalName": "Importaciones Castillo Diana S.R.L.",
+    "tradeName": "Importaciones Castillo Diana",
+    "email": "importacionesc@empresa.cn",
+    "phone": "5996171943",
+    "address": {
+      "line1": "Paseo de la Reforma 63-67",
+      "line2": "",
+      "city": "Shanghai",
+      "state": "São Paulo",
+      "postalCode": "52208"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s150",
+    "country": "CN",
+    "taxIdForeign": "JVW1FF69",
+    "legalName": "Ferretería Chavez Monica S.R.L.",
+    "tradeName": "Ferretería Chavez Monica",
+    "email": "ferreteríachav@empresa.cn",
+    "phone": "439522732763",
+    "address": {
+      "line1": "Boulevard Liberación 2-12",
+      "line2": "",
+      "city": "Shenzhen",
+      "state": "Florida",
+      "postalCode": "49107"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_150.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s151",
+    "country": "CO",
+    "taxIdForeign": "JUQJ6MJDHV",
+    "legalName": "Cerinor Reyes Juan Ltd.",
+    "tradeName": "Cerinor Reyes Juan",
+    "email": "cerinorreyesju@empresa.co",
+    "phone": "42517256860",
+    "address": {
+      "line1": "Avenida Reforma 53-79",
+      "line2": "",
+      "city": "Bogotá",
+      "state": "Antioquia",
+      "postalCode": "35030"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s152",
+    "country": "US",
+    "taxIdForeign": "U2G9X1",
+    "legalName": "Suministros Herrera Paola Ltd.",
+    "tradeName": "Suministros Herrera Paola",
+    "email": "suministrosher@empresa.us",
+    "phone": "41086612",
+    "address": {
+      "line1": "Avenida Reforma 47-85",
+      "line2": "",
+      "city": "Los Angeles",
+      "state": "San Salvador",
+      "postalCode": "56450"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s153",
+    "country": "GT",
+    "nit": "43341783",
+    "legalName": "Distribuciones Sanchez Ricardo SpA",
+    "tradeName": "Distribuciones Sanchez Ricardo",
+    "email": "distribuciones@empresa.gt",
+    "phone": "90399015",
+    "address": {
+      "line1": "Carretera a El Salvador 25-68",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "Madrid",
+      "postalCode": "40324"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s154",
+    "country": "HN",
+    "taxIdForeign": "K0MSB2P6G",
+    "legalName": "Cerinor Juarez Miguel S.A. de C.V.",
+    "tradeName": "Cerinor Juarez Miguel",
+    "email": "cerinorjuarezm@empresa.hn",
+    "phone": "11844316074",
+    "address": {
+      "line1": "Boulevard Liberación 55-7",
+      "line2": "",
+      "city": "Tegucigalpa",
+      "state": "São Paulo",
+      "postalCode": "35788"
+    },
+    "category": "OTRO",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s155",
+    "country": "GT",
+    "nit": "49017371",
+    "legalName": "LockTech Flores Luis S.R.L.",
+    "tradeName": "LockTech Flores Luis",
+    "email": "locktechflores@outlook.com",
+    "phone": "69769968",
+    "address": {
+      "line1": "Boulevard Liberación 72-40",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "Francisco Morazán",
+      "postalCode": "52280"
+    },
+    "category": "FERRETERIA",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s156",
+    "country": "ES",
+    "taxIdForeign": "R7QSQDYPDUTW",
+    "legalName": "Ferretería Lopez Fernando S.R.L.",
+    "tradeName": "Ferretería Lopez Fernando",
+    "email": "ferreteríalope@gmail.com",
+    "phone": "597079178136",
+    "address": {
+      "line1": "Avenida Reforma 9-31",
+      "line2": "",
+      "city": "Barcelona",
+      "state": "Antioquia",
+      "postalCode": "70686"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s157",
+    "country": "GT",
+    "nit": "63704911",
+    "legalName": "Cerraduras Velasquez Andres Corp.",
+    "tradeName": "Cerraduras Velasquez Andres",
+    "email": "cerradurasvela@outlook.com",
+    "phone": "48260379",
+    "address": {
+      "line1": "Zona 12 3-54",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "Guangdong",
+      "postalCode": "37100"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s158",
+    "country": "CN",
+    "taxIdForeign": "DNG6A0UZOXKU",
+    "legalName": "Cerraduras Martinez Andrea S.A. de C.V.",
+    "tradeName": "Cerraduras Martinez Andrea",
+    "email": "cerradurasmart@gmail.com",
+    "phone": "440878666066",
+    "address": {
+      "line1": "Nanjing Rd 10-16",
+      "line2": "",
+      "city": "Shenzhen",
+      "state": "San Salvador",
+      "postalCode": "42126"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s159",
+    "country": "GT",
+    "nit": "60994507",
+    "legalName": "LockTech Velasquez Diego S.A.",
+    "tradeName": "LockTech Velasquez Diego",
+    "email": "locktechvelasq@gmail.com",
+    "phone": "40230024",
+    "address": {
+      "line1": "Zona 1 93-34",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "San José",
+      "postalCode": "95766"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_159.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s160",
+    "country": "CO",
+    "taxIdForeign": "DHX1S0ZA",
+    "legalName": "Comercial Lopez Sergio S.R.L.",
+    "tradeName": "Comercial Lopez Sergio",
+    "email": "comerciallopez@outlook.com",
+    "phone": "1121811874760",
+    "address": {
+      "line1": "Zona 1 78-74",
+      "line2": "",
+      "city": "Cali",
+      "state": "San Salvador",
+      "postalCode": "74397"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s161",
+    "country": "GT",
+    "nit": "88695939",
+    "legalName": "Suministros Santos Sergio S.A.",
+    "tradeName": "Suministros Santos Sergio",
+    "email": "suministrossan@outlook.com",
+    "phone": "49767314",
+    "address": {
+      "line1": "Broadway 51-7",
+      "line2": "",
+      "city": "Mixco",
+      "state": "Panamá",
+      "postalCode": "94211"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s162",
+    "country": "GT",
+    "nit": "70694110",
+    "legalName": "LockTech Martinez Oscar Ltd.",
+    "tradeName": "LockTech Martinez Oscar",
+    "email": "locktechmartin@empresa.gt",
+    "phone": "91232407",
+    "address": {
+      "line1": "Nanjing Rd 20-55",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "San Salvador",
+      "postalCode": "8333"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s163",
+    "country": "GT",
+    "nit": "21257318",
+    "legalName": "LockTech Torres Monica Ltd.",
+    "tradeName": "LockTech Torres Monica",
+    "email": "locktechtorres@gmail.com",
+    "phone": "30530816",
+    "address": {
+      "line1": "Zona 1 61-46",
+      "line2": "",
+      "city": "Guatemala",
+      "state": "Francisco Morazán",
+      "postalCode": "93076"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s164",
+    "country": "GT",
+    "nit": "16296135",
+    "legalName": "Importaciones Flores Claudia Ltd.",
+    "tradeName": "Importaciones Flores Claudia",
+    "email": "importacionesf@outlook.com",
+    "phone": "51946297",
+    "address": {
+      "line1": "Avenida Reforma 42-47",
+      "line2": "",
+      "city": "Antigua",
+      "state": "Madrid",
+      "postalCode": "10921"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s165",
+    "country": "CR",
+    "taxIdForeign": "5S9YTDH1Z",
+    "legalName": "Logística Garcia Ivan S.R.L.",
+    "tradeName": "Logística Garcia Ivan",
+    "email": "logísticagarci@outlook.com",
+    "phone": "42152338785607",
+    "address": {
+      "line1": "Nanjing Rd 30-37",
+      "line2": "",
+      "city": "San José",
+      "state": "Panamá",
+      "postalCode": "1513"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s166",
+    "country": "HN",
+    "taxIdForeign": "7Z2SY4G6RN",
+    "legalName": "Distribuciones Mazariegos Pablo Corp.",
+    "tradeName": "Distribuciones Mazariegos Pablo",
+    "email": "distribuciones@empresa.hn",
+    "phone": "63357808274365",
+    "address": {
+      "line1": "Av. Paulista 42-75",
+      "line2": "",
+      "city": "Tegucigalpa",
+      "state": "Florida",
+      "postalCode": "19138"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s167",
+    "country": "GT",
+    "nit": "26454078",
+    "legalName": "Logística Gomez Maria Ltd.",
+    "tradeName": "Logística Gomez Maria",
+    "email": "logísticagomez@gmail.com",
+    "phone": "61485518",
+    "address": {
+      "line1": "Nanjing Rd 41-50",
+      "line2": "",
+      "city": "Antigua",
+      "state": "Francisco Morazán",
+      "postalCode": "96549"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s168",
+    "country": "SV",
+    "taxIdForeign": "LQJHP5Z",
+    "legalName": "Ferretería Ramirez Carlos S.A.",
+    "tradeName": "Ferretería Ramirez Carlos",
+    "email": "ferreteríarami@empresa.sv",
+    "phone": "393924305",
+    "address": {
+      "line1": "Zona 10 14-1",
+      "line2": "",
+      "city": "San Salvador",
+      "state": "San Salvador",
+      "postalCode": "52438"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_168.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s169",
+    "country": "GT",
+    "nit": "93097909",
+    "legalName": "Cerinor Ramirez Oscar S.A.",
+    "tradeName": "Cerinor Ramirez Oscar",
+    "email": "cerinorramirez@gmail.com",
+    "phone": "72955819",
+    "address": {
+      "line1": "Boulevard Liberación 17-55",
+      "line2": "",
+      "city": "Antigua",
+      "state": "San Salvador",
+      "postalCode": "4832"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_169.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s170",
+    "country": "US",
+    "taxIdForeign": "MYZ31U15",
+    "legalName": "Suministros Perez Diana S.A. de C.V.",
+    "tradeName": "Suministros Perez Diana",
+    "email": "suministrosper@outlook.com",
+    "phone": "1039862996813",
+    "address": {
+      "line1": "Boulevard Liberación 94-81",
+      "line2": "",
+      "city": "Houston",
+      "state": "San Salvador",
+      "postalCode": "59921"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s171",
+    "country": "CN",
+    "taxIdForeign": "J3QGC8JB4R",
+    "legalName": "Comercial Campos Andres S.A. de C.V.",
+    "tradeName": "Comercial Campos Andres",
+    "email": "comercialcampo@outlook.com",
+    "phone": "8716970498172",
+    "address": {
+      "line1": "6a Avenida 16-98",
+      "line2": "",
+      "city": "Shanghai",
+      "state": "Panamá",
+      "postalCode": "60257"
+    },
+    "category": "MATERIALES",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s172",
+    "country": "CO",
+    "taxIdForeign": "YBSBK9E",
+    "legalName": "Logística Fuentes Diego Corp.",
+    "tradeName": "Logística Fuentes Diego",
+    "email": "logísticafuent@empresa.co",
+    "phone": "21984994245080",
+    "address": {
+      "line1": "Zona 12 95-8",
+      "line2": "",
+      "city": "Cali",
+      "state": "Guangdong",
+      "postalCode": "20761"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s173",
+    "country": "GT",
+    "nit": "91507913",
+    "legalName": "Cerraduras Hernandez Veronica SpA",
+    "tradeName": "Cerraduras Hernandez Veronica",
+    "email": "cerradurashern@gmail.com",
+    "phone": "99106545",
+    "address": {
+      "line1": "Zona 12 7-24",
+      "line2": "",
+      "city": "Antigua",
+      "state": "San José",
+      "postalCode": "26335"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s174",
+    "country": "GT",
+    "nit": "66058765",
+    "legalName": "Distribuciones Campos Juan Corp.",
+    "tradeName": "Distribuciones Campos Juan",
+    "email": "distribuciones@gmail.com",
+    "phone": "95559651",
+    "address": {
+      "line1": "Zona 11 6-79",
+      "line2": "",
+      "city": "Mixco",
+      "state": "Guangdong",
+      "postalCode": "28731"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_174.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s175",
+    "country": "GT",
+    "nit": "77998077",
+    "legalName": "Cerinor Pineda Jose S.A.",
+    "tradeName": "Cerinor Pineda Jose",
+    "email": "cerinorpinedaj@gmail.com",
+    "phone": "66543371",
+    "address": {
+      "line1": "Zona 18 17-26",
+      "line2": "",
+      "city": "Mixco",
+      "state": "Francisco Morazán",
+      "postalCode": "67653"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s176",
+    "country": "GT",
+    "nit": "80866840",
+    "legalName": "Importaciones Torres Miguel S.A. de C.V.",
+    "tradeName": "Importaciones Torres Miguel",
+    "email": "importacionest@empresa.gt",
+    "phone": "96063806",
+    "address": {
+      "line1": "Boulevard Liberación 30-37",
+      "line2": "",
+      "city": "Antigua",
+      "state": "Madrid",
+      "postalCode": "77233"
+    },
+    "category": "FERRETERIA",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s177",
+    "country": "CN",
+    "taxIdForeign": "M6HSI81E5D",
+    "legalName": "Cerraduras Navarro Maria SpA",
+    "tradeName": "Cerraduras Navarro Maria",
+    "email": "cerradurasnava@empresa.cn",
+    "phone": "57138516",
+    "address": {
+      "line1": "Zona 10 12-14",
+      "line2": "",
+      "city": "Shenzhen",
+      "state": "Panamá",
+      "postalCode": "35338"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s178",
+    "country": "SV",
+    "taxIdForeign": "PC1ULH0IJ81",
+    "legalName": "Logística Rojas Luisa Ltd.",
+    "tradeName": "Logística Rojas Luisa",
+    "email": "logísticarojas@outlook.com",
+    "phone": "955517716217050",
+    "address": {
+      "line1": "Boulevard Liberación 93-63",
+      "line2": "",
+      "city": "San Salvador",
+      "state": "São Paulo",
+      "postalCode": "7436"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s179",
+    "country": "GT",
+    "nit": "56549889",
+    "legalName": "Comercial Pineda Juan Ltd.",
+    "tradeName": "Comercial Pineda Juan",
+    "email": "comercialpined@gmail.com",
+    "phone": "55818660",
+    "address": {
+      "line1": "Av. Insurgentes 96-18",
+      "line2": "",
+      "city": "Guatemala",
+      "state": "Francisco Morazán",
+      "postalCode": "45572"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_179.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s180",
+    "country": "GT",
+    "nit": "10568947",
+    "legalName": "Distribuciones Herrera Diana S.A. de C.V.",
+    "tradeName": "Distribuciones Herrera Diana",
+    "email": "distribuciones@outlook.com",
+    "phone": "51922662",
+    "address": {
+      "line1": "Zona 10 47-6",
+      "line2": "",
+      "city": "Antigua",
+      "state": "Guatemala",
+      "postalCode": "77447"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s181",
+    "country": "CR",
+    "taxIdForeign": "PZQR2INF",
+    "legalName": "Distribuciones Solis Beatriz S.A.",
+    "tradeName": "Distribuciones Solis Beatriz",
+    "email": "distribuciones@outlook.com",
+    "phone": "93720918718",
+    "address": {
+      "line1": "Zona 10 35-32",
+      "line2": "",
+      "city": "San José",
+      "state": "Panamá",
+      "postalCode": "18577"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s182",
+    "country": "ES",
+    "taxIdForeign": "SQCKAUPT9L",
+    "legalName": "Suministros Vasquez Veronica Corp.",
+    "tradeName": "Suministros Vasquez Veronica",
+    "email": "suministrosvas@outlook.com",
+    "phone": "758794084",
+    "address": {
+      "line1": "Zona 18 55-21",
+      "line2": "",
+      "city": "Valencia",
+      "state": "San Salvador",
+      "postalCode": "57459"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s183",
+    "country": "PA",
+    "taxIdForeign": "1UCOCDA",
+    "legalName": "Ferretería Velasquez Sergio S.A.",
+    "tradeName": "Ferretería Velasquez Sergio",
+    "email": "ferreteríavela@outlook.com",
+    "phone": "146721333047668",
+    "address": {
+      "line1": "Gran Vía 1-84",
+      "line2": "",
+      "city": "Ciudad de Panamá",
+      "state": "Francisco Morazán",
+      "postalCode": "62383"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s184",
+    "country": "PA",
+    "taxIdForeign": "7386CHE",
+    "legalName": "Comercial Campos Hugo S.A.",
+    "tradeName": "Comercial Campos Hugo",
+    "email": "comercialcampo@gmail.com",
+    "phone": "52308137507782",
+    "address": {
+      "line1": "Av. Paulista 17-35",
+      "line2": "",
+      "city": "Ciudad de Panamá",
+      "state": "Florida",
+      "postalCode": "95753"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s185",
+    "country": "MX",
+    "taxIdForeign": "YO3LS3TU8",
+    "legalName": "Suministros Herrera Sofia Corp.",
+    "tradeName": "Suministros Herrera Sofia",
+    "email": "suministrosher@empresa.mx",
+    "phone": "230569666",
+    "address": {
+      "line1": "Paseo de la Reforma 31-30",
+      "line2": "",
+      "city": "Guadalajara",
+      "state": "Francisco Morazán",
+      "postalCode": "67856"
+    },
+    "category": "LOGISTICA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_185.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s186",
+    "country": "GT",
+    "nit": "33777165",
+    "legalName": "Distribuciones Rojas Alejandra S.A. de C.V.",
+    "tradeName": "Distribuciones Rojas Alejandra",
+    "email": "distribuciones@outlook.com",
+    "phone": "50877546",
+    "address": {
+      "line1": "Gran Vía 44-20",
+      "line2": "",
+      "city": "Quetzaltenango",
+      "state": "São Paulo",
+      "postalCode": "29298"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s187",
+    "country": "US",
+    "taxIdForeign": "0RWKRNO7AQS",
+    "legalName": "LockTech Gonzalez Andrea S.A.",
+    "tradeName": "LockTech Gonzalez Andrea",
+    "email": "locktechgonzal@empresa.us",
+    "phone": "80336815",
+    "address": {
+      "line1": "Gran Vía 35-83",
+      "line2": "",
+      "city": "Houston",
+      "state": "Antioquia",
+      "postalCode": "51238"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s188",
+    "country": "ES",
+    "taxIdForeign": "G9TAU0F",
+    "legalName": "Importaciones Barrios Monica SpA",
+    "tradeName": "Importaciones Barrios Monica",
+    "email": "importacionesb@outlook.com",
+    "phone": "89339689463",
+    "address": {
+      "line1": "Paseo de la Reforma 86-41",
+      "line2": "",
+      "city": "Barcelona",
+      "state": "Florida",
+      "postalCode": "78441"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s189",
+    "country": "HN",
+    "taxIdForeign": "JIXNCNZ",
+    "legalName": "Suministros Lopez Gabriela Corp.",
+    "tradeName": "Suministros Lopez Gabriela",
+    "email": "suministroslop@empresa.hn",
+    "phone": "92718952002100",
+    "address": {
+      "line1": "Zona 10 64-73",
+      "line2": "",
+      "city": "Tegucigalpa",
+      "state": "Antioquia",
+      "postalCode": "18302"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s190",
+    "country": "GT",
+    "nit": "53249297",
+    "legalName": "Ferretería Velasquez Ivan S.R.L.",
+    "tradeName": "Ferretería Velasquez Ivan",
+    "email": "ferreteríavela@outlook.com",
+    "phone": "30199252",
+    "address": {
+      "line1": "Boulevard Liberación 97-10",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "San José",
+      "postalCode": "84537"
+    },
+    "category": "MATERIALES",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s191",
+    "country": "CR",
+    "taxIdForeign": "1KJV5B6Z9",
+    "legalName": "Logística Torres Pedro S.A. de C.V.",
+    "tradeName": "Logística Torres Pedro",
+    "email": "logísticatorre@gmail.com",
+    "phone": "99580759786491",
+    "address": {
+      "line1": "Gran Vía 36-78",
+      "line2": "",
+      "city": "San José",
+      "state": "Antioquia",
+      "postalCode": "86222"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_191.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s192",
+    "country": "CN",
+    "taxIdForeign": "US58ZQQST",
+    "legalName": "Cerraduras Rojas Raul S.A. de C.V.",
+    "tradeName": "Cerraduras Rojas Raul",
+    "email": "cerradurasroja@gmail.com",
+    "phone": "88108841",
+    "address": {
+      "line1": "Boulevard Liberación 80-83",
+      "line2": "",
+      "city": "Shenzhen",
+      "state": "Madrid",
+      "postalCode": "63671"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s193",
+    "country": "GT",
+    "nit": "84907845",
+    "legalName": "Comercial Campos Carlos SpA",
+    "tradeName": "Comercial Campos Carlos",
+    "email": "comercialcampo@gmail.com",
+    "phone": "70793009",
+    "address": {
+      "line1": "Paseo de la Reforma 25-64",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "Madrid",
+      "postalCode": "62760"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s194",
+    "country": "GT",
+    "nit": "59929501",
+    "legalName": "Cerraduras Alvarado Juan S.A. de C.V.",
+    "tradeName": "Cerraduras Alvarado Juan",
+    "email": "cerradurasalva@outlook.com",
+    "phone": "47914575",
+    "address": {
+      "line1": "6a Avenida 74-88",
+      "line2": "",
+      "city": "Villa Nueva",
+      "state": "Florida",
+      "postalCode": "29139"
+    },
+    "category": "OTRO",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s195",
+    "country": "GT",
+    "nit": "86943214",
+    "legalName": "Importaciones Mazariegos Sergio SpA",
+    "tradeName": "Importaciones Mazariegos Sergio",
+    "email": "importacionesm@empresa.gt",
+    "phone": "86760649",
+    "address": {
+      "line1": "6a Avenida 84-92",
+      "line2": "",
+      "city": "Mixco",
+      "state": "Madrid",
+      "postalCode": "41221"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_195.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s196",
+    "country": "ES",
+    "taxIdForeign": "XFWRPD3",
+    "legalName": "Suministros Velasquez Carolina SpA",
+    "tradeName": "Suministros Velasquez Carolina",
+    "email": "suministrosvel@outlook.com",
+    "phone": "64334706199456",
+    "address": {
+      "line1": "Avenida Reforma 75-60",
+      "line2": "",
+      "city": "Valencia",
+      "state": "Madrid",
+      "postalCode": "18467"
+    },
+    "category": "OTRO",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s197",
+    "country": "PA",
+    "taxIdForeign": "DQPFFD0QG",
+    "legalName": "Cerraduras Santos Pablo S.R.L.",
+    "tradeName": "Cerraduras Santos Pablo",
+    "email": "cerradurassant@empresa.pa",
+    "phone": "2725416049",
+    "address": {
+      "line1": "Carretera a El Salvador 73-58",
+      "line2": "",
+      "city": "Ciudad de Panamá",
+      "state": "São Paulo",
+      "postalCode": "55923"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s198",
+    "country": "ES",
+    "taxIdForeign": "PQS1GC8D",
+    "legalName": "Ferretería Cruz Paola S.A. de C.V.",
+    "tradeName": "Ferretería Cruz Paola",
+    "email": "ferreteríacruz@outlook.com",
+    "phone": "5715594092263",
+    "address": {
+      "line1": "Nanjing Rd 12-66",
+      "line2": "",
+      "city": "Valencia",
+      "state": "Madrid",
+      "postalCode": "54647"
+    },
+    "category": "MATERIALES",
+    "status": "INACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s199",
+    "country": "HN",
+    "taxIdForeign": "ST1T4FPED9W4",
+    "legalName": "Ferretería Velasquez Hugo S.A. de C.V.",
+    "tradeName": "Ferretería Velasquez Hugo",
+    "email": "ferreteríavela@gmail.com",
+    "phone": "2438356863616",
+    "address": {
+      "line1": "Paseo de la Reforma 84-28",
+      "line2": "",
+      "city": "Tegucigalpa",
+      "state": "Madrid",
+      "postalCode": "5172"
+    },
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_199.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "s200",
+    "country": "MX",
+    "taxIdForeign": "9E6N2KIZG5UJ",
+    "legalName": "Suministros Flores Paola S.A. de C.V.",
+    "tradeName": "Suministros Flores Paola",
+    "email": "suministrosflo@gmail.com",
+    "phone": "9227976439538",
+    "address": {
+      "line1": "Gran Vía 76-94",
+      "line2": "",
+      "city": "Guadalajara",
+      "state": "Guatemala",
+      "postalCode": "10194"
+    },
+    "category": "MATERIALES",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "documents": [
+      "contrato_200.pdf"
+    ],
+    "createdAt": "2025-01-01"
+  },
+  {
+    "id": "ac31c966-8d3e-4122-8aa7-35ae96cc1723",
+    "country": "GT",
+    "nit": "78978788",
+    "legalName": "Prueba S.A",
+    "tradeName": "Juego",
+    "email": "jdany.escobar@gmail.com",
+    "phone": "58947784",
+    "category": "FERRETERIA",
+    "status": "ACTIVE",
+    "kind": "SUPPLIER",
+    "createdAt": "2025-10-30",
+    "updatedAt": "2025-10-30T01:29:09.499Z"
+  }
+]

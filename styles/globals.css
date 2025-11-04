@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --bg: #ffffff; }
+body { @apply bg-[var(--bg)] text-gray-900; }

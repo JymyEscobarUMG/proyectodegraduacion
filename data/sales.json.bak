@@ -1,0 +1,305 @@
+[
+  {
+    "id": "1f0d9d9f-0ac8-4dfb-a0a8-516a333e3f0a",
+    "number": "F-2025-341515",
+    "date": "2025-10-31T06:27:27.674Z",
+    "currency": "GTQ",
+    "customerNit": "10234567",
+    "customerName": "Mario Hernández",
+    "vatRate": 0.12,
+    "subtotalGTQ": 423,
+    "vatGTQ": 50.76,
+    "totalGTQ": 473.76,
+    "lines": [
+      {
+        "productId": "prod-0026",
+        "productName": "Bisagra 3\" x 3\" c/ tornillos (par)",
+        "unit": "par",
+        "qty": 2,
+        "priceGTQ": 35,
+        "lineTotalGTQ": 70,
+        "vatRate": 0.12
+      },
+      {
+        "productId": "prod-0027",
+        "productName": "Bisagra de piano 1 m",
+        "unit": "unidad",
+        "qty": 2,
+        "priceGTQ": 75,
+        "lineTotalGTQ": 150,
+        "vatRate": 0.12
+      },
+      {
+        "productId": "prod-0029",
+        "productName": "Bisagra soldar 3\" reforzada (par)",
+        "unit": "par",
+        "qty": 1,
+        "priceGTQ": 28,
+        "lineTotalGTQ": 28,
+        "vatRate": 0.12
+      },
+      {
+        "productId": "prod-0023",
+        "productName": "Bombín llave-mariposa 60 mm",
+        "unit": "unidad",
+        "qty": 1,
+        "priceGTQ": 175,
+        "lineTotalGTQ": 175,
+        "vatRate": 0.12
+      }
+    ],
+    "createdAt": "2025-10-31T06:27:27.674Z"
+  },
+  {
+    "id": "2c9c01ad-1f37-43c6-944a-28e66b9724bd",
+    "number": "F-2025-757765",
+    "date": "2025-10-31T18:18:21.318Z",
+    "currency": "GTQ",
+    "customerNit": "11234568",
+    "customerName": "Ana López",
+    "vatRate": 0.12,
+    "subtotalGTQ": 283,
+    "vatGTQ": 33.96,
+    "totalGTQ": 316.96,
+    "lines": [
+      {
+        "productId": "prod-0024",
+        "productName": "Bombín latón 50 mm",
+        "unit": "unidad",
+        "qty": 1,
+        "priceGTQ": 120,
+        "lineTotalGTQ": 120,
+        "vatRate": 0.12
+      },
+      {
+        "productId": "prod-0012",
+        "productName": "Candado hierro 50 mm arco largo",
+        "unit": "unidad",
+        "qty": 2,
+        "priceGTQ": 49,
+        "lineTotalGTQ": 98,
+        "vatRate": 0.12
+      },
+      {
+        "productId": "prod-0013",
+        "productName": "Candado latón macizo 40 mm",
+        "unit": "unidad",
+        "qty": 1,
+        "priceGTQ": 65,
+        "lineTotalGTQ": 65,
+        "vatRate": 0.12
+      }
+    ],
+    "createdAt": "2025-10-31T18:18:21.318Z"
+  },
+  {
+    "id": "3401de3a-4fad-4991-9bcb-c5bd95dd0fdd",
+    "number": "F-2025-665614",
+    "date": "2025-10-31T18:26:28.626Z",
+    "currency": "GTQ",
+    "customerNit": "11234568",
+    "customerName": "Ana López",
+    "vatRate": 0.12,
+    "subtotalGTQ": 35,
+    "vatGTQ": 4.2,
+    "totalGTQ": 39.2,
+    "lines": [
+      {
+        "productId": "prod-0026",
+        "productName": "Bisagra 3\" x 3\" c/ tornillos (par)",
+        "unit": "par",
+        "qty": 1,
+        "priceGTQ": 35,
+        "lineTotalGTQ": 35,
+        "vatRate": 0.12
+      }
+    ],
+    "createdAt": "2025-10-31T18:26:28.626Z"
+  },
+  {
+    "id": "326c1960-ae2b-4fa2-b80e-6c29d9b97bac",
+    "number": "F-2025-084689",
+    "date": "2025-10-31T18:26:52.399Z",
+    "currency": "GTQ",
+    "customerNit": "11234568",
+    "customerName": "Ana López",
+    "vatRate": 0.12,
+    "subtotalGTQ": 35,
+    "vatGTQ": 4.2,
+    "totalGTQ": 39.2,
+    "lines": [
+      {
+        "productId": "prod-0026",
+        "productName": "Bisagra 3\" x 3\" c/ tornillos (par)",
+        "unit": "par",
+        "qty": 1,
+        "priceGTQ": 35,
+        "lineTotalGTQ": 35,
+        "vatRate": 0.12
+      }
+    ],
+    "createdAt": "2025-10-31T18:26:52.399Z"
+  },
+  {
+    "id": "9ef00ad6-f425-4536-a112-6ff6d2e08d4e",
+    "number": "F-2025-892470",
+    "date": "2025-10-31T18:33:50.980Z",
+    "currency": "GTQ",
+    "customerNit": "11234568",
+    "customerName": "Ana López",
+    "vatRate": 0.12,
+    "subtotalGTQ": 84,
+    "vatGTQ": 10.08,
+    "totalGTQ": 94.08,
+    "lines": [
+      {
+        "productId": "prod-0026",
+        "productName": "Bisagra 3\" x 3\" c/ tornillos (par)",
+        "unit": "par",
+        "qty": 1,
+        "priceGTQ": 35,
+        "lineTotalGTQ": 35,
+        "vatRate": 0.12
+      },
+      {
+        "productId": "prod-0012",
+        "productName": "Candado hierro 50 mm arco largo",
+        "unit": "unidad",
+        "qty": 1,
+        "priceGTQ": 49,
+        "lineTotalGTQ": 49,
+        "vatRate": 0.12
+      }
+    ],
+    "createdAt": "2025-10-31T18:33:50.980Z"
+  },
+  {
+    "id": "83bb2be4-e1b8-4cac-95a9-04d9187637fe",
+    "number": "F-2025-725601",
+    "date": "2025-10-31T20:31:40.471Z",
+    "currency": "GTQ",
+    "customerNit": "14234561",
+    "customerName": "José Pérez",
+    "vatRate": 0.12,
+    "subtotalGTQ": 35,
+    "vatGTQ": 4.2,
+    "totalGTQ": 39.2,
+    "lines": [
+      {
+        "productId": "prod-0026",
+        "productName": "Bisagra 3\" x 3\" c/ tornillos (par)",
+        "unit": "par",
+        "qty": 1,
+        "priceGTQ": 35,
+        "lineTotalGTQ": 35,
+        "vatRate": 0.12
+      }
+    ],
+    "createdAt": "2025-10-31T20:31:40.471Z"
+  },
+  {
+    "id": "04f29cab-157a-4715-a77f-843fdcf94201",
+    "number": "F-2025-893409",
+    "date": "2025-10-31T20:37:51.075Z",
+    "currency": "GTQ",
+    "customerNit": "14234561",
+    "customerName": "José Pérez",
+    "vatRate": 0.12,
+    "subtotalGTQ": 35,
+    "vatGTQ": 4.2,
+    "totalGTQ": 39.2,
+    "lines": [
+      {
+        "productId": "prod-0026",
+        "productName": "Bisagra 3\" x 3\" c/ tornillos (par)",
+        "unit": "par",
+        "qty": 1,
+        "priceGTQ": 35,
+        "lineTotalGTQ": 35,
+        "vatRate": 0.12
+      }
+    ],
+    "createdAt": "2025-10-31T20:37:51.075Z"
+  },
+  {
+    "id": "cf88e557-9426-494c-9305-30f826856fab",
+    "number": "F-2025-252070",
+    "date": "2025-10-31T20:38:20.427Z",
+    "currency": "GTQ",
+    "customerNit": "14234561",
+    "customerName": "José Pérez",
+    "vatRate": 0.12,
+    "subtotalGTQ": 75,
+    "vatGTQ": 9,
+    "totalGTQ": 84,
+    "lines": [
+      {
+        "productId": "prod-0027",
+        "productName": "Bisagra de piano 1 m",
+        "unit": "unidad",
+        "qty": 1,
+        "priceGTQ": 75,
+        "lineTotalGTQ": 75,
+        "vatRate": 0.12
+      }
+    ],
+    "createdAt": "2025-10-31T20:38:20.427Z"
+  },
+  {
+    "id": "719c0960-10b0-4548-b48e-5cc871756218",
+    "number": "F-2025-441811",
+    "date": "2025-10-31T20:42:47.533Z",
+    "currency": "GTQ",
+    "customerNit": "11234568",
+    "customerName": "Ana López",
+    "vatRate": 0.12,
+    "subtotalGTQ": 240,
+    "vatGTQ": 28.8,
+    "totalGTQ": 268.8,
+    "lines": [
+      {
+        "productId": "prod-0024",
+        "productName": "Bombín latón 50 mm",
+        "unit": "unidad",
+        "qty": 2,
+        "priceGTQ": 120,
+        "lineTotalGTQ": 240,
+        "vatRate": 0.12
+      }
+    ],
+    "createdAt": "2025-10-31T20:42:47.533Z"
+  },
+  {
+    "id": "97bd3058-5522-4216-9f35-5b163fe8bf1a",
+    "number": "F-2025-148414",
+    "date": "2025-11-03T02:21:39.813Z",
+    "currency": "GTQ",
+    "customerNit": "14234561",
+    "customerName": "José Pérez",
+    "vatRate": 0.12,
+    "subtotalGTQ": 169,
+    "vatGTQ": 20.28,
+    "totalGTQ": 189.28,
+    "lines": [
+      {
+        "productId": "prod-0024",
+        "productName": "Bombín latón 50 mm",
+        "unit": "unidad",
+        "qty": 1,
+        "priceGTQ": 120,
+        "lineTotalGTQ": 120,
+        "vatRate": 0.12
+      },
+      {
+        "productId": "prod-0012",
+        "productName": "Candado hierro 50 mm arco largo",
+        "unit": "unidad",
+        "qty": 1,
+        "priceGTQ": 49,
+        "lineTotalGTQ": 49,
+        "vatRate": 0.12
+      }
+    ],
+    "createdAt": "2025-11-03T02:21:39.813Z"
+  }
+]

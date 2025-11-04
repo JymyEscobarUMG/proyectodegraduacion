@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cat-llaves",
+    "code": "LLA",
+    "name": "Llaves",
+    "status": "ACTIVE",
+    "createdAt": "2025-10-30T12:00:00Z",
+    "updatedAt": "2025-10-31T05:52:21.166Z"
+  },
+  {
+    "id": "cat-pomos",
+    "code": "POM",
+    "name": "Pomos",
+    "status": "ACTIVE",
+    "createdAt": "2025-10-30T12:00:00Z"
+  },
+  {
+    "id": "cat-candados",
+    "code": "CAN",
+    "name": "Candados",
+    "status": "ACTIVE",
+    "createdAt": "2025-10-30T12:00:00Z"
+  },
+  {
+    "id": "cat-otros",
+    "code": "OTR",
+    "name": "Otros",
+    "status": "INACTIVE",
+    "createdAt": "2025-10-30T12:00:00Z",
+    "updatedAt": "2025-10-31T05:52:18.039Z"
+  }
+]

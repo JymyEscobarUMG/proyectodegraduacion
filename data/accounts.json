@@ -1,0 +1,66 @@
+[
+  { "id":"a001","code":"1","name":"Activo","class":"ASSET","level":1,"allowPosting":false,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a002","code":"1.1","name":"Efectivo y Equivalentes","class":"ASSET","parentCode":"1","level":2,"allowPosting":false,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a003","code":"1.1.01","name":"Caja General","class":"ASSET","parentCode":"1.1","level":3,"allowPosting":true,"isCash":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a004","code":"1.1.02","name":"Caja Chica","class":"ASSET","parentCode":"1.1","level":3,"allowPosting":true,"isCash":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+
+  { "id":"a005","code":"1.1.10","name":"Bancos GTQ","class":"ASSET","parentCode":"1.1","level":3,"allowPosting":false,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a006","code":"1.1.10.01","name":"Banco BI GTQ","class":"ASSET","parentCode":"1.1.10","level":4,"allowPosting":true,"isBank":true,"currency":"GTQ","normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a007","code":"1.1.10.02","name":"Banco G&T GTQ","class":"ASSET","parentCode":"1.1.10","level":4,"allowPosting":true,"isBank":true,"currency":"GTQ","normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+
+  { "id":"a008","code":"1.2","name":"Cuentas por Cobrar","class":"ASSET","parentCode":"1","level":2,"allowPosting":false,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a009","code":"1.2.01","name":"Clientes Nacionales","class":"ASSET","parentCode":"1.2","level":3,"allowPosting":true,"isReconcilable":true,"requiresThird":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a010","code":"1.2.02","name":"Anticipos a Proveedores","class":"ASSET","parentCode":"1.2","level":3,"allowPosting":true,"isReconcilable":true,"requiresThird":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+
+  { "id":"a011","code":"1.3","name":"Inventarios","class":"ASSET","parentCode":"1","level":2,"allowPosting":false,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a012","code":"1.3.01","name":"Llaves – Inventario","class":"ASSET","parentCode":"1.3","level":3,"allowPosting":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a013","code":"1.3.02","name":"Pomos – Inventario","class":"ASSET","parentCode":"1.3","level":3,"allowPosting":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a014","code":"1.3.03","name":"Cerraduras – Inventario","class":"ASSET","parentCode":"1.3","level":3,"allowPosting":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+
+  { "id":"a015","code":"1.4","name":"Impuestos por Recuperar","class":"ASSET","parentCode":"1","level":2,"allowPosting":false,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a016","code":"1.4.01","name":"IVA Crédito Fiscal","class":"ASSET","parentCode":"1.4","level":3,"allowPosting":true,"taxTag":"VAT_CREDIT","normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+
+  { "id":"a017","code":"2","name":"Pasivo","class":"LIABILITY","level":1,"allowPosting":false,"normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a018","code":"2.1","name":"Cuentas por Pagar","class":"LIABILITY","parentCode":"2","level":2,"allowPosting":false,"normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a019","code":"2.1.01","name":"Proveedores Nacionales","class":"LIABILITY","parentCode":"2.1","level":3,"allowPosting":true,"isReconcilable":true,"requiresThird":true,"normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a020","code":"2.1.02","name":"Proveedores del Exterior","class":"LIABILITY","parentCode":"2.1","level":3,"allowPosting":true,"isReconcilable":true,"requiresThird":true,"normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+
+  { "id":"a021","code":"2.2","name":"Impuestos por Pagar","class":"LIABILITY","parentCode":"2","level":2,"allowPosting":false,"normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a022","code":"2.2.01","name":"IVA por Pagar","class":"LIABILITY","parentCode":"2.2","level":3,"allowPosting":true,"taxTag":"VAT_PAYABLE","normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a023","code":"2.3.01","name":"Préstamos Bancarios CP","class":"LIABILITY","parentCode":"2","level":2,"allowPosting":true,"normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+
+  { "id":"a024","code":"3","name":"Patrimonio","class":"EQUITY","level":1,"allowPosting":false,"normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a025","code":"3.1.01","name":"Capital Social","class":"EQUITY","parentCode":"3","level":2,"allowPosting":true,"normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a026","code":"3.2.01","name":"Resultados Acumulados","class":"EQUITY","parentCode":"3","level":2,"allowPosting":true,"normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+
+  { "id":"a027","code":"4","name":"Ingresos","class":"REVENUE","level":1,"allowPosting":false,"normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a028","code":"4.1","name":"Ingresos Operacionales","class":"REVENUE","parentCode":"4","level":2,"allowPosting":false,"normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a029","code":"4.1.01","name":"Ventas Llaves y Pomos (Locales)","class":"REVENUE","parentCode":"4.1","level":3,"allowPosting":true,"cashflowTag":"OPERATING","normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a030","code":"4.1.02","name":"Ventas Cerraduras (Locales)","class":"REVENUE","parentCode":"4.1","level":3,"allowPosting":true,"cashflowTag":"OPERATING","normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a031","code":"4.1.10","name":"Ventas Exportación","class":"REVENUE","parentCode":"4.1","level":3,"allowPosting":true,"cashflowTag":"OPERATING","normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+
+  { "id":"a032","code":"4.9","name":"Otros Ingresos","class":"REVENUE","parentCode":"4","level":2,"allowPosting":false,"normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a033","code":"4.9.01","name":"Ganancia por Diferencia Cambiaria","class":"REVENUE","parentCode":"4.9","level":3,"allowPosting":true,"normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+
+  { "id":"a034","code":"5","name":"Gastos","class":"EXPENSE","level":1,"allowPosting":false,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a035","code":"5.1","name":"Costo de Ventas","class":"EXPENSE","parentCode":"5","level":2,"allowPosting":false,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a036","code":"5.1.01","name":"Costo de Ventas Llaves y Pomos","class":"EXPENSE","parentCode":"5.1","level":3,"allowPosting":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a037","code":"5.1.02","name":"Costo de Ventas Cerraduras","class":"EXPENSE","parentCode":"5.1","level":3,"allowPosting":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+
+  { "id":"a038","code":"5.2","name":"Gastos de Operación","class":"EXPENSE","parentCode":"5","level":2,"allowPosting":false,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a039","code":"5.2.01","name":"Alquileres","class":"EXPENSE","parentCode":"5.2","level":3,"allowPosting":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a040","code":"5.2.02","name":"Servicios Básicos","class":"EXPENSE","parentCode":"5.2","level":3,"allowPosting":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a041","code":"5.2.03","name":"Publicidad y Mercadeo","class":"EXPENSE","parentCode":"5.2","level":3,"allowPosting":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a042","code":"5.2.04","name":"Gastos de Envío y Fletes","class":"EXPENSE","parentCode":"5.2","level":3,"allowPosting":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a043","code":"5.2.05","name":"Aranceles e Importación","class":"EXPENSE","parentCode":"5.2","level":3,"allowPosting":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+
+  { "id":"a044","code":"5.3","name":"Otros Gastos","class":"EXPENSE","parentCode":"5","level":2,"allowPosting":false,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a045","code":"5.3.01","name":"Pérdida por Diferencia Cambiaria","class":"EXPENSE","parentCode":"5.3","level":3,"allowPosting":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+
+  { "id":"a046","code":"1.5","name":"Activos Fijos","class":"ASSET","parentCode":"1","level":2,"allowPosting":false,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a047","code":"1.5.01","name":"Mobiliario y Equipo","class":"ASSET","parentCode":"1.5","level":3,"allowPosting":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a048","code":"1.5.02","name":"Equipo de Cómputo","class":"ASSET","parentCode":"1.5","level":3,"allowPosting":true,"normalBalance":"DEBIT","status":"ACTIVE","createdAt":"2025-01-01" },
+
+  { "id":"a049","code":"2.4","name":"Provisiones y Acumulaciones","class":"LIABILITY","parentCode":"2","level":2,"allowPosting":false,"normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" },
+  { "id":"a050","code":"2.4.01","name":"Provisión Aguinaldo y Bono 14","class":"LIABILITY","parentCode":"2.4","level":3,"allowPosting":true,"normalBalance":"CREDIT","status":"ACTIVE","createdAt":"2025-01-01" }
+]

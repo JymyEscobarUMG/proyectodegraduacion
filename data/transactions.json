@@ -1,0 +1,621 @@
+[
+  {
+    "id": "t1",
+    "date": "2025-09-30",
+    "reference": "TX-001",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 1011.73
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 1011.73
+      }
+    ]
+  },
+  {
+    "id": "t2",
+    "date": "2025-10-01",
+    "reference": "TX-002",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 693.77
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 693.77
+      }
+    ]
+  },
+  {
+    "id": "t3",
+    "date": "2025-10-02",
+    "reference": "TX-003",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 516.41
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 516.41
+      }
+    ]
+  },
+  {
+    "id": "t4",
+    "date": "2025-10-03",
+    "reference": "TX-004",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 1139.94
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 1139.94
+      }
+    ]
+  },
+  {
+    "id": "t5",
+    "date": "2025-10-04",
+    "reference": "TX-005",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 1426.51
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 1426.51
+      }
+    ]
+  },
+  {
+    "id": "t6",
+    "date": "2025-10-05",
+    "reference": "TX-006",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 1256.76
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 1256.76
+      }
+    ]
+  },
+  {
+    "id": "t7",
+    "date": "2025-10-06",
+    "reference": "TX-007",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 532.19
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 532.19
+      }
+    ]
+  },
+  {
+    "id": "t8",
+    "date": "2025-10-07",
+    "reference": "TX-008",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 774.86
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 774.86
+      }
+    ]
+  },
+  {
+    "id": "t9",
+    "date": "2025-10-08",
+    "reference": "TX-009",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 344.59
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 344.59
+      }
+    ]
+  },
+  {
+    "id": "t10",
+    "date": "2025-10-09",
+    "reference": "TX-010",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 1289.54
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 1289.54
+      }
+    ]
+  },
+  {
+    "id": "t11",
+    "date": "2025-10-10",
+    "reference": "TX-011",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 1401.9
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 1401.9
+      }
+    ]
+  },
+  {
+    "id": "t12",
+    "date": "2025-10-11",
+    "reference": "TX-012",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 1278.01
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 1278.01
+      }
+    ]
+  },
+  {
+    "id": "t13",
+    "date": "2025-10-12",
+    "reference": "TX-013",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 526.33
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 526.33
+      }
+    ]
+  },
+  {
+    "id": "t14",
+    "date": "2025-10-13",
+    "reference": "TX-014",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 1028.9
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 1028.9
+      }
+    ]
+  },
+  {
+    "id": "t15",
+    "date": "2025-10-14",
+    "reference": "TX-015",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 1237.77
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 1237.77
+      }
+    ]
+  },
+  {
+    "id": "t16",
+    "date": "2025-10-15",
+    "reference": "TX-016",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 1020.6
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 1020.6
+      }
+    ]
+  },
+  {
+    "id": "t17",
+    "date": "2025-10-16",
+    "reference": "TX-017",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 526.45
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 526.45
+      }
+    ]
+  },
+  {
+    "id": "t18",
+    "date": "2025-10-17",
+    "reference": "TX-018",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 772.34
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 772.34
+      }
+    ]
+  },
+  {
+    "id": "t19",
+    "date": "2025-10-18",
+    "reference": "TX-019",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 764.03
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 764.03
+      }
+    ]
+  },
+  {
+    "id": "t20",
+    "date": "2025-10-19",
+    "reference": "TX-020",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 1055.89
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 1055.89
+      }
+    ]
+  },
+  {
+    "id": "t21",
+    "date": "2025-10-20",
+    "reference": "TX-021",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 338.32
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 338.32
+      }
+    ]
+  },
+  {
+    "id": "t22",
+    "date": "2025-10-21",
+    "reference": "TX-022",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 184
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 184
+      }
+    ]
+  },
+  {
+    "id": "t23",
+    "date": "2025-10-22",
+    "reference": "TX-023",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 275.96
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 275.96
+      }
+    ]
+  },
+  {
+    "id": "t24",
+    "date": "2025-10-23",
+    "reference": "TX-024",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 113.03
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 113.03
+      }
+    ]
+  },
+  {
+    "id": "t25",
+    "date": "2025-10-24",
+    "reference": "TX-025",
+    "currency": "GTQ",
+    "memo": "Transacción demo",
+    "lines": [
+      {
+        "accountCode": "1.1.01",
+        "dc": "D",
+        "amount": 345.47
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 345.47
+      }
+    ]
+  },
+  {
+    "id": "58f8a25c-936c-4151-b965-28bb31aac902",
+    "date": "2025-10-30",
+    "reference": "fgdfg",
+    "currency": "GTQ",
+    "lines": [
+      {
+        "accountCode": "1.1.10.01",
+        "dc": "D",
+        "amount": 100
+      },
+      {
+        "accountCode": "1.2.01",
+        "dc": "C",
+        "amount": 50
+      },
+      {
+        "accountCode": "1.3.01",
+        "dc": "C",
+        "amount": 50
+      }
+    ],
+    "createdAt": "2025-10-30T03:18:43.943Z"
+  },
+  {
+    "id": "f3cbdec1-b365-47ed-89fa-0737891b74ec",
+    "date": "2025-10-31",
+    "reference": "FAC-2025-00001",
+    "memo": "Venta FAC-2025-00001",
+    "currency": "GTQ",
+    "lines": [
+      {
+        "accountCode": "1.2.01",
+        "dc": "D",
+        "amount": 428.96
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 383
+      },
+      {
+        "dc": "C",
+        "amount": 45.96
+      }
+    ],
+    "createdAt": "2025-10-31T05:59:38.029Z"
+  },
+  {
+    "id": "abfa3adf-fb2b-4a4f-beb5-376da0eb3996",
+    "date": "2025-10-31",
+    "reference": "FAC-2025-00002",
+    "memo": "Venta FAC-2025-00002",
+    "currency": "GTQ",
+    "lines": [
+      {
+        "accountCode": "1.2.01",
+        "dc": "D",
+        "amount": 833.28
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 744
+      },
+      {
+        "dc": "C",
+        "amount": 89.28
+      }
+    ],
+    "createdAt": "2025-10-31T06:08:01.649Z"
+  },
+  {
+    "id": "3ae6db0c-e120-41b5-9e72-2e99cd7720ac",
+    "date": "2025-10-31",
+    "reference": "FAC-2025-00003",
+    "memo": "Venta FAC-2025-00003",
+    "currency": "GTQ",
+    "lines": [
+      {
+        "accountCode": "1.2.01",
+        "dc": "D",
+        "amount": 833.28
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 744
+      },
+      {
+        "dc": "C",
+        "amount": 89.28
+      }
+    ],
+    "createdAt": "2025-10-31T06:09:53.301Z"
+  },
+  {
+    "id": "e01af9ba-d1ee-4778-bc19-9a8773813da3",
+    "date": "2025-10-31",
+    "reference": "FAC-2025-00004",
+    "memo": "Venta FAC-2025-00004",
+    "currency": "GTQ",
+    "lines": [
+      {
+        "accountCode": "1.2.01",
+        "dc": "D",
+        "amount": 833.28
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 744
+      },
+      {
+        "dc": "C",
+        "amount": 89.28
+      }
+    ],
+    "createdAt": "2025-10-31T06:10:21.246Z"
+  },
+  {
+    "id": "389e6394-2117-4e8c-8b0e-a4f361faf01a",
+    "date": "2025-10-31",
+    "reference": "FAC-2025-00005",
+    "memo": "Venta FAC-2025-00005",
+    "currency": "GTQ",
+    "lines": [
+      {
+        "accountCode": "1.2.01",
+        "dc": "D",
+        "amount": 833.28
+      },
+      {
+        "accountCode": "4.1.01",
+        "dc": "C",
+        "amount": 744
+      },
+      {
+        "dc": "C",
+        "amount": 89.28
+      }
+    ],
+    "createdAt": "2025-10-31T06:10:45.705Z"
+  }
+]

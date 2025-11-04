@@ -1,0 +1,12 @@
+[
+  { "id": "c001", "nit": "10234567", "firstName": "Mario",   "lastName": "Hernández", "email": "mario.hernandez@gmail.com", "phone": "51234567", "status": "ACTIVE" },
+  { "id": "c002", "nit": "11234568", "firstName": "Ana",     "lastName": "López",     "email": "ana.lopez@outlook.com",    "phone": "52345678", "status": "ACTIVE" },
+  { "id": "c003", "nit": "12234569", "firstName": "Carlos",  "lastName": "García",    "email": "carlos.garcia@gmail.com",  "phone": "53456789", "status": "ACTIVE" },
+  { "id": "c004", "nit": "13234560", "firstName": "Lucía",   "lastName": "Ramírez",   "email": "lucia.ramirez@outlook.com","phone": "54567890", "status": "ACTIVE" },
+  { "id": "c005", "nit": "14234561", "firstName": "José",    "lastName": "Pérez",     "email": "jose.perez@gmail.com",     "phone": "55678901", "status": "ACTIVE" },
+  { "id": "c006", "nit": "15234562", "firstName": "Sofía",   "lastName": "Morales",   "email": "sofia.morales@gmail.com",  "phone": "56789012", "status": "ACTIVE" },
+  { "id": "c007", "nit": "16234563", "firstName": "Diego",   "lastName": "Cano",      "email": "diego.cano@outlook.com",   "phone": "57890123", "status": "ACTIVE" },
+  { "id": "c008", "nit": "17234564", "firstName": "Marcela", "lastName": "Ortíz",     "email": "marcela.ortiz@gmail.com",  "phone": "58901234", "status": "ACTIVE" },
+  { "id": "c009", "nit": "18234565", "firstName": "Ricardo", "lastName": "Méndez",    "email": "ricardo.mendez@outlook.com","phone": "59012345", "status": "ACTIVE" },
+  { "id": "c010", "nit": "19234566", "firstName": "Paola",   "lastName": "Aguilar",   "email": "paola.aguilar@gmail.com",  "phone": "50123456", "status": "ACTIVE" }
+]

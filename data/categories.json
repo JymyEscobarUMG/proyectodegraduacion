@@ -1,0 +1,36 @@
+[
+  { "id": "cat-llaves", "code": "LLA", "name": "Llaves", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-pomos", "code": "POM", "name": "Pomos", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-candados", "code": "CAN", "name": "Candados", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-cerraduras", "code": "CER", "name": "Cerraduras mecánicas", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-cilindros", "code": "CIL", "name": "Cilindros / bombines", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-bisagras", "code": "BIS", "name": "Bisagras", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-picaportes", "code": "PIC", "name": "Picaportes / pestillos", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-cerrojos", "code": "CRJ", "name": "Cerrojos", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-manijas", "code": "MAN", "name": "Manijas / jaladeras", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-pasadores", "code": "PAS", "name": "Pasadores / aldabas", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+
+  { "id": "cat-escudos", "code": "ESC", "name": "Escudos / bocallaves", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-topes-puerta", "code": "TOP", "name": "Topes de puerta", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-mirillas", "code": "MIR", "name": "Mirillas / ojos mágicos", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-herraje-porton", "code": "HPT", "name": "Herrajes para portón", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-rieles", "code": "RIE", "name": "Rieles y correderas", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+
+  { "id": "cat-cajas-fuertes", "code": "CFT", "name": "Cajas fuertes / cofres", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-accesorios-puerta", "code": "ACP", "name": "Accesorios de puerta", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-tornilleria", "code": "TOR", "name": "Tornillería y fijaciones", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-brocas", "code": "BRO", "name": "Brocas / puntas", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-sierras", "code": "SIE", "name": "Sierras / hojas de corte", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+
+  { "id": "cat-lubricantes", "code": "LUB", "name": "Lubricantes y aceites", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-adhesivos", "code": "ADH", "name": "Adhesivos / pegamentos", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-selladores", "code": "SEL", "name": "Selladores / silicones", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-pintura-spray", "code": "PSP", "name": "Pintura en spray", "status": "INACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-burletes", "code": "BUR", "name": "Burletes / sellos clima", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+
+  { "id": "cat-control-acceso", "code": "CAE", "name": "Control de acceso electrónico", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-cerraduras-electronicas", "code": "CEL", "name": "Cerraduras electrónicas / smart", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-bisagra-piso", "code": "BIP", "name": "Bisagras de piso / cierrapuertas", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-herraje-ventana", "code": "HVN", "name": "Herrajes de ventana / corredera", "status": "ACTIVE", "createdAt": "2025-10-30T12:00:00Z" },
+  { "id": "cat-senalizacion", "code": "SEN", "name": "Señalización / placas", "status": "INACTIVE", "createdAt": "2025-10-30T12:00:00Z" }
+]

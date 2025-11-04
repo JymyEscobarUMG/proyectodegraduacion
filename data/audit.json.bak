@@ -1,0 +1,1041 @@
+[
+  {
+    "id": "d458ad5d-4a5a-4f99-98b0-4b4999a0de59",
+    "ts": "2025-10-29T04:27:54.007Z",
+    "actor": "system",
+    "action": "CREATE",
+    "entity": "Budget",
+    "after": {
+      "id": "a8729594-dcdc-47f5-89de-96a40a6765be",
+      "year": 2025,
+      "costCenter": "GENERALg",
+      "accountCode": "5.1.01",
+      "amount": 0
+    }
+  },
+  {
+    "id": "de1ca056-b772-4cd8-ad5d-361cddf06eb3",
+    "ts": "2025-10-29T04:36:37.342Z",
+    "actor": "system",
+    "action": "CREATE",
+    "entity": "Invoice",
+    "after": {
+      "id": "16c2692b-9ef2-4d49-8320-bdfaad281a1e",
+      "kind": "AP",
+      "partyId": "s8",
+      "date": "2025-10-29",
+      "currency": "GTQ",
+      "reference": "FAC-006",
+      "amount": 0,
+      "status": "OPEN",
+      "accountCode": "1.2.01",
+      "applications": []
+    }
+  },
+  {
+    "id": "08e29341-78eb-4eed-bccb-aa26fc05fce8",
+    "ts": "2025-10-29T05:05:16.725Z",
+    "actor": "system",
+    "action": "DELETE",
+    "entity": "customers",
+    "before": {
+      "id": "c5",
+      "nit": "CF005",
+      "name": "Cliente 5",
+      "status": "ACTIVE",
+      "kind": "CUSTOMER"
+    }
+  },
+  {
+    "id": "3bbd6d17-7908-4c1f-b05b-d1ca5d699ef0",
+    "ts": "2025-10-29T05:05:24.811Z",
+    "actor": "system",
+    "action": "DELETE",
+    "entity": "customers",
+    "before": {
+      "id": "c10",
+      "nit": "CF010",
+      "name": "Cliente 10",
+      "status": "ACTIVE",
+      "kind": "CUSTOMER"
+    }
+  },
+  {
+    "id": "74f791a1-d049-42b5-8c6c-0f9993e68fe9",
+    "ts": "2025-10-29T05:32:25.198Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Customer",
+    "after": {
+      "id": "c002",
+      "nit": "40265423",
+      "firstName": "Andrea",
+      "lastName": "Estrada",
+      "email": "andreaestrada@outlook.com",
+      "phone": "31615594",
+      "status": "ACTIVE",
+      "profile": "NORMAL",
+      "creditBalance": 150.54,
+      "kind": "CUSTOMER",
+      "createdAt": "2025-01-01",
+      "name": "Andrea Estrada"
+    }
+  },
+  {
+    "id": "711531b8-90f8-4973-8f96-7e41e32f3f8a",
+    "ts": "2025-10-29T05:32:35.719Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Customer",
+    "after": {
+      "id": "c001",
+      "nit": "43321819",
+      "firstName": "Mario",
+      "lastName": "Hernández",
+      "email": "mario.hernandez@gmail.com",
+      "phone": "33389083",
+      "status": "ACTIVE",
+      "profile": "IMPORTANTE",
+      "creditBalance": 200.42,
+      "kind": "CUSTOMER",
+      "createdAt": "2025-01-01"
+    }
+  },
+  {
+    "id": "8884584d-6bb5-4c11-affd-24f776520c52",
+    "ts": "2025-10-29T05:32:44.932Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Customer",
+    "after": {
+      "id": "c001",
+      "nit": "43321819",
+      "firstName": "Mario",
+      "lastName": "Hernández",
+      "email": "mario.hernandez@gmail.com",
+      "phone": "33389083",
+      "status": "ACTIVE",
+      "profile": "PROBLEMATICO",
+      "creditBalance": 200.42,
+      "kind": "CUSTOMER",
+      "createdAt": "2025-01-01"
+    }
+  },
+  {
+    "id": "5b42b38f-11de-4cc0-9ab5-143b784e1c9e",
+    "ts": "2025-10-29T05:32:50.877Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Customer",
+    "after": {
+      "id": "c001",
+      "nit": "43321819",
+      "firstName": "Mario",
+      "lastName": "Hernández",
+      "email": "mario.hernandez@gmail.com",
+      "phone": "33389083",
+      "status": "ACTIVE",
+      "profile": "NORMAL",
+      "creditBalance": 200.42,
+      "kind": "CUSTOMER",
+      "createdAt": "2025-01-01"
+    }
+  },
+  {
+    "id": "20119197-d045-4a35-b600-253a835fe7f3",
+    "ts": "2025-10-29T05:32:55.455Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Customer",
+    "after": {
+      "id": "c001",
+      "nit": "43321819",
+      "firstName": "Mario",
+      "lastName": "Hernández",
+      "email": "mario.hernandez@gmail.com",
+      "phone": "33389083",
+      "status": "ACTIVE",
+      "profile": "MOROSO",
+      "creditBalance": 200.42,
+      "kind": "CUSTOMER",
+      "createdAt": "2025-01-01"
+    }
+  },
+  {
+    "id": "51907560-4e76-4c20-8798-2b57a60a914d",
+    "ts": "2025-10-29T05:33:02.082Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Customer",
+    "after": {
+      "id": "c001",
+      "nit": "43321819",
+      "firstName": "Mario",
+      "lastName": "Hernández",
+      "email": "mario.hernandez@gmail.com",
+      "phone": "33389083",
+      "status": "ACTIVE",
+      "profile": "NORMAL",
+      "creditBalance": 200.42,
+      "kind": "CUSTOMER",
+      "createdAt": "2025-01-01"
+    }
+  },
+  {
+    "id": "214be585-5400-4ae0-bebc-3ca87a49bbd1",
+    "ts": "2025-10-29T05:35:59.223Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Customer",
+    "after": {
+      "id": "c004",
+      "nit": "28327648",
+      "firstName": "Jorge",
+      "lastName": "López",
+      "email": "jorge.lopez51@gmail.com",
+      "phone": "40564139",
+      "status": "ACTIVE",
+      "profile": "NORMAL",
+      "creditBalance": 75.21,
+      "kind": "CUSTOMER",
+      "createdAt": "2025-01-01"
+    }
+  },
+  {
+    "id": "aeb6f172-d845-4983-a61a-efc32ef356aa",
+    "ts": "2025-10-29T05:49:12.257Z",
+    "actor": "system",
+    "action": "CREATE",
+    "entity": "customers",
+    "after": {
+      "id": "5b972ad2-0f5c-4d1d-920b-619a2a503eb8",
+      "nit": "48587894",
+      "name": "Jymy Escobar",
+      "status": "ACTIVE",
+      "kind": "CUSTOMER"
+    }
+  },
+  {
+    "id": "c7a6be10-6415-4d22-9737-4c8593fcce5c",
+    "ts": "2025-10-29T05:52:16.566Z",
+    "actor": "system",
+    "action": "CREATE",
+    "entity": "customers",
+    "after": {
+      "id": "67ee2f40-d618-47d5-b711-c4a83aff33e2",
+      "nit": "58456454",
+      "name": "Evelyn Ortiz",
+      "status": "ACTIVE",
+      "kind": "CUSTOMER"
+    }
+  },
+  {
+    "id": "c7afba39-0b2e-4b9c-843a-3bb8e54b761d",
+    "ts": "2025-10-29T05:54:24.404Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Customer",
+    "after": {
+      "id": "5b972ad2-0f5c-4d1d-920b-619a2a503eb8",
+      "nit": "48587894",
+      "name": "Jymy Escobar",
+      "status": "INACTIVE",
+      "kind": "CUSTOMER"
+    }
+  },
+  {
+    "id": "d296aa51-785b-4b76-ba26-4c109e91b6d8",
+    "ts": "2025-10-29T05:58:02.009Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Customer",
+    "after": {
+      "id": "5b972ad2-0f5c-4d1d-920b-619a2a503eb8",
+      "nit": "48587894",
+      "name": "Jymy Escobar",
+      "status": "INACTIVE",
+      "kind": "CUSTOMER",
+      "firstName": "Jymy",
+      "lastName": "Escobar",
+      "email": "sdfsdfsdf@gmail.com",
+      "phone": "32434233",
+      "profile": "NORMAL",
+      "creditBalance": 0,
+      "createdAt": "2025-10-29"
+    }
+  },
+  {
+    "id": "bfcfea7e-e5df-4e13-a19f-95213e9c66a0",
+    "ts": "2025-10-29T05:58:22.992Z",
+    "actor": "system",
+    "action": "CREATE",
+    "entity": "Customer",
+    "after": {
+      "id": "aa532948-1a82-42db-b509-263cc5a80eca",
+      "nit": "65465646",
+      "firstName": "Pancho",
+      "lastName": "Lopez",
+      "name": "Pancho Lopez",
+      "email": "pancho@gmail.com",
+      "phone": "65468656",
+      "status": "ACTIVE",
+      "profile": "NORMAL",
+      "creditBalance": 0,
+      "kind": "CUSTOMER",
+      "createdAt": "2025-10-29"
+    }
+  },
+  {
+    "id": "7108c450-eb39-4291-aac6-0472625f814c",
+    "ts": "2025-10-29T05:58:51.561Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Customer",
+    "after": {
+      "id": "aa532948-1a82-42db-b509-263cc5a80eca",
+      "nit": "65465646",
+      "firstName": "Pancho",
+      "lastName": "Lopez",
+      "name": "Pancho Lopez",
+      "email": "pancho@gmail.com",
+      "phone": "65468656",
+      "status": "ACTIVE",
+      "profile": "MOROSO",
+      "creditBalance": 0,
+      "kind": "CUSTOMER",
+      "createdAt": "2025-10-29"
+    }
+  },
+  {
+    "id": "c33bb50e-a7d6-4902-a8c4-0cd975a616d2",
+    "ts": "2025-10-29T05:58:53.593Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Customer",
+    "after": {
+      "id": "aa532948-1a82-42db-b509-263cc5a80eca",
+      "nit": "65465646",
+      "firstName": "Pancho",
+      "lastName": "Lopez",
+      "name": "Pancho Lopez",
+      "email": "pancho@gmail.com",
+      "phone": "65468656",
+      "status": "ACTIVE",
+      "profile": "PROBLEMATICO",
+      "creditBalance": 0,
+      "kind": "CUSTOMER",
+      "createdAt": "2025-10-29"
+    }
+  },
+  {
+    "id": "bb2dd1b0-8ed2-4a63-a8e5-1f64b4c87e50",
+    "ts": "2025-10-29T05:58:55.331Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Customer",
+    "after": {
+      "id": "aa532948-1a82-42db-b509-263cc5a80eca",
+      "nit": "65465646",
+      "firstName": "Pancho",
+      "lastName": "Lopez",
+      "name": "Pancho Lopez",
+      "email": "pancho@gmail.com",
+      "phone": "65468656",
+      "status": "ACTIVE",
+      "profile": "IMPORTANTE",
+      "creditBalance": 0,
+      "kind": "CUSTOMER",
+      "createdAt": "2025-10-29"
+    }
+  },
+  {
+    "id": "efcc20f3-6f3c-4453-af2b-3de47809f1e0",
+    "ts": "2025-10-29T06:00:47.657Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Customer",
+    "after": {
+      "id": "67ee2f40-d618-47d5-b711-c4a83aff33e2",
+      "nit": "58456454",
+      "firstName": "Evelyn",
+      "lastName": "Ortiz",
+      "name": "Evelyn Ortiz",
+      "email": "evelyn.ortiz@gmail.com",
+      "phone": "48678922",
+      "status": "ACTIVE",
+      "profile": "NORMAL",
+      "creditBalance": 0,
+      "kind": "CUSTOMER",
+      "createdAt": "2025-10-29"
+    }
+  },
+  {
+    "id": "7743cd14-de5e-41e0-a38b-309f367a0542",
+    "ts": "2025-10-30T01:02:54.287Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Supplier",
+    "before": {
+      "id": "s001"
+    },
+    "after": {
+      "id": "s001"
+    }
+  },
+  {
+    "id": "f0af916a-19cc-4e05-a811-0edab8419fc1",
+    "ts": "2025-10-30T01:03:02.949Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Supplier",
+    "before": {
+      "id": "s001"
+    },
+    "after": {
+      "id": "s001"
+    }
+  },
+  {
+    "id": "12371b39-4b80-4f78-bbd9-072d462707e6",
+    "ts": "2025-10-30T01:03:20.702Z",
+    "actor": "system",
+    "action": "SOFT_DELETE",
+    "entity": "Supplier",
+    "after": {
+      "id": "s004",
+      "status": "ACTIVE"
+    }
+  },
+  {
+    "id": "517dbf70-314d-4925-88f6-f04ef4f7a579",
+    "ts": "2025-10-30T01:28:22.787Z",
+    "actor": "system",
+    "action": "CREATE",
+    "entity": "Supplier",
+    "after": {
+      "id": "ac31c966-8d3e-4122-8aa7-35ae96cc1723",
+      "country": "GT",
+      "nit": "78978788",
+      "legalName": "Prueba S.A.",
+      "tradeName": "Juegos",
+      "email": "jdany.escobar@gmail.com",
+      "phone": "58947786",
+      "category": "FERRETERIA",
+      "status": "ACTIVE",
+      "kind": "SUPPLIER",
+      "createdAt": "2025-10-30"
+    }
+  },
+  {
+    "id": "3be7ae44-91fb-4e7f-8f79-869f04d8ab63",
+    "ts": "2025-10-30T01:29:09.505Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Supplier",
+    "before": {
+      "id": "ac31c966-8d3e-4122-8aa7-35ae96cc1723"
+    },
+    "after": {
+      "id": "ac31c966-8d3e-4122-8aa7-35ae96cc1723"
+    }
+  },
+  {
+    "id": "a300b867-496d-4936-9ddf-c565a8049adc",
+    "ts": "2025-10-30T01:29:59.575Z",
+    "actor": "system",
+    "action": "CREATE",
+    "entity": "Invoice",
+    "after": {
+      "id": "a79b8181-6ca1-465e-a2ab-d401b62a1d67",
+      "kind": "AR",
+      "partyId": "c087",
+      "date": "2025-10-30",
+      "currency": "GTQ",
+      "reference": "FAC-001",
+      "amount": 200,
+      "status": "OPEN",
+      "accountCode": "1.2.01",
+      "applications": []
+    }
+  },
+  {
+    "id": "d2f33fff-05c2-4e23-aa5d-7953b18f6329",
+    "ts": "2025-10-30T03:18:43.950Z",
+    "actor": "system",
+    "action": "CREATE",
+    "entity": "JournalEntry",
+    "after": {
+      "id": "58f8a25c-936c-4151-b965-28bb31aac902",
+      "date": "2025-10-30",
+      "reference": "fgdfg",
+      "currency": "GTQ",
+      "lines": [
+        {
+          "accountCode": "1.1.10.01",
+          "dc": "D",
+          "amount": 100
+        },
+        {
+          "accountCode": "1.2.01",
+          "dc": "C",
+          "amount": 50
+        },
+        {
+          "accountCode": "1.3.01",
+          "dc": "C",
+          "amount": 50
+        }
+      ],
+      "createdAt": "2025-10-30T03:18:43.943Z"
+    }
+  },
+  {
+    "id": "b45f516d-1b29-491a-b3a9-03e2577bd5dc",
+    "ts": "2025-10-30T05:07:09.626Z",
+    "actor": "system",
+    "action": "CREATE",
+    "entity": "Invoice",
+    "after": {
+      "id": "8d2d678a-0664-4d7f-b3e3-fd893499eb56",
+      "kind": "AR",
+      "partyId": "c001",
+      "date": "2025-10-30",
+      "currency": "GTQ",
+      "reference": "FAC-100",
+      "amount": 2000,
+      "status": "OPEN",
+      "accountCode": "1.2.01",
+      "applications": []
+    }
+  },
+  {
+    "id": "64cf4be4-ce67-4fb8-8372-c376ee8d91b4",
+    "ts": "2025-10-31T05:52:16.865Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Category",
+    "before": {
+      "id": "cat-otros",
+      "code": "OTR",
+      "name": "Otros",
+      "status": "INACTIVE",
+      "createdAt": "2025-10-30T12:00:00Z"
+    },
+    "after": {
+      "id": "cat-otros",
+      "code": "OTR",
+      "name": "Otros",
+      "status": "ACTIVE",
+      "createdAt": "2025-10-30T12:00:00Z",
+      "updatedAt": "2025-10-31T05:52:16.865Z"
+    }
+  },
+  {
+    "id": "5e0b450d-7186-4824-b0aa-e76fb9d1e405",
+    "ts": "2025-10-31T05:52:18.039Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Category",
+    "before": {
+      "id": "cat-otros",
+      "code": "OTR",
+      "name": "Otros",
+      "status": "ACTIVE",
+      "createdAt": "2025-10-30T12:00:00Z",
+      "updatedAt": "2025-10-31T05:52:16.865Z"
+    },
+    "after": {
+      "id": "cat-otros",
+      "code": "OTR",
+      "name": "Otros",
+      "status": "INACTIVE",
+      "createdAt": "2025-10-30T12:00:00Z",
+      "updatedAt": "2025-10-31T05:52:18.039Z"
+    }
+  },
+  {
+    "id": "df6f0771-f5da-4867-a88b-cb9cd701c9a0",
+    "ts": "2025-10-31T05:52:19.664Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Category",
+    "before": {
+      "id": "cat-llaves",
+      "code": "LLA",
+      "name": "Llaves",
+      "status": "ACTIVE",
+      "createdAt": "2025-10-30T12:00:00Z"
+    },
+    "after": {
+      "id": "cat-llaves",
+      "code": "LLA",
+      "name": "Llaves",
+      "status": "INACTIVE",
+      "createdAt": "2025-10-30T12:00:00Z",
+      "updatedAt": "2025-10-31T05:52:19.664Z"
+    }
+  },
+  {
+    "id": "f6b6e87a-db43-4ddc-8bdd-a78d24bd1fad",
+    "ts": "2025-10-31T05:52:21.166Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Category",
+    "before": {
+      "id": "cat-llaves",
+      "code": "LLA",
+      "name": "Llaves",
+      "status": "INACTIVE",
+      "createdAt": "2025-10-30T12:00:00Z",
+      "updatedAt": "2025-10-31T05:52:19.664Z"
+    },
+    "after": {
+      "id": "cat-llaves",
+      "code": "LLA",
+      "name": "Llaves",
+      "status": "ACTIVE",
+      "createdAt": "2025-10-30T12:00:00Z",
+      "updatedAt": "2025-10-31T05:52:21.166Z"
+    }
+  },
+  {
+    "id": "c3e07bd5-47d0-43ef-93e6-d1fed53a662d",
+    "ts": "2025-10-31T05:52:22.515Z",
+    "actor": "system",
+    "action": "UPDATE",
+    "entity": "Category",
+    "before": {
+      "id": "cat-otros",
+      "code": "OTR",
+      "name": "Otros",
+      "status": "INACTIVE",
+      "createdAt": "2025-10-30T12:00:00Z",
+      "updatedAt": "2025-10-31T05:52:18.039Z"
+    },
+    "after": {
+      "id": "cat-otros",
+      "code": "OTR",
+      "name": "Otros",
+      "status": "ACTIVE",
+      "createdAt": "2025-10-30T12:00:00Z",
+      "updatedAt": "2025-10-31T05:52:22.515Z"
+    }
+  },
+  {
+    "id": "43d1531e-52a7-405a-a338-d12aa3930694",
+    "ts": "2025-10-31T05:55:17.363Z",
+    "actor": "system",
+    "action": "STATUS",
+    "entity": "Product",
+    "before": {
+      "id": "p-003",
+      "sku": "CD-0500",
+      "name": "Candado Reforzado 50mm",
+      "category": "Candados",
+      "unit": "unidad",
+      "priceGTQ": 75,
+      "costGTQ": 48,
+      "stockQty": 120,
+      "minStock": 30,
+      "vatRate": 0.12,
+      "status": "ACTIVE",
+      "createdAt": "2025-10-30T12:00:00Z"
+    },
+    "after": {
+      "id": "p-003",
+      "sku": "CD-0500",
+      "name": "Candado Reforzado 50mm",
+      "category": "Candados",
+      "unit": "unidad",
+      "priceGTQ": 75,
+      "costGTQ": 48,
+      "stockQty": 120,
+      "minStock": 30,
+      "vatRate": 0.12,
+      "status": "INACTIVE",
+      "createdAt": "2025-10-30T12:00:00Z",
+      "updatedAt": "2025-10-31T05:55:17.363Z"
+    }
+  },
+  {
+    "id": "84781027-7078-436f-8ea3-ac2908204adc",
+    "ts": "2025-10-31T05:55:18.587Z",
+    "actor": "system",
+    "action": "STATUS",
+    "entity": "Product",
+    "before": {
+      "id": "p-003",
+      "sku": "CD-0500",
+      "name": "Candado Reforzado 50mm",
+      "category": "Candados",
+      "unit": "unidad",
+      "priceGTQ": 75,
+      "costGTQ": 48,
+      "stockQty": 120,
+      "minStock": 30,
+      "vatRate": 0.12,
+      "status": "INACTIVE",
+      "createdAt": "2025-10-30T12:00:00Z",
+      "updatedAt": "2025-10-31T05:55:17.363Z"
+    },
+    "after": {
+      "id": "p-003",
+      "sku": "CD-0500",
+      "name": "Candado Reforzado 50mm",
+      "category": "Candados",
+      "unit": "unidad",
+      "priceGTQ": 75,
+      "costGTQ": 48,
+      "stockQty": 120,
+      "minStock": 30,
+      "vatRate": 0.12,
+      "status": "ACTIVE",
+      "createdAt": "2025-10-30T12:00:00Z",
+      "updatedAt": "2025-10-31T05:55:18.587Z"
+    }
+  },
+  {
+    "id": "e4c300b0-45e2-4500-b357-94537539feb5",
+    "ts": "2025-10-31T05:59:38.029Z",
+    "actor": "system",
+    "action": "CREATE",
+    "entity": "Sale",
+    "after": {
+      "id": "cd88df4d-df77-4242-bfed-cda9c85e225e",
+      "number": "FAC-2025-00001",
+      "date": "2025-10-31",
+      "customerId": "c001",
+      "nit": "10234567",
+      "customerName": "Mario Hernández",
+      "currency": "GTQ",
+      "lines": [
+        {
+          "productId": "prod-0026",
+          "sku": "BIS-001",
+          "name": "Bisagra 3\" x 3\" c/ tornillos (par)",
+          "qty": 3,
+          "unitPrice": 35,
+          "lineTotal": 105
+        },
+        {
+          "productId": "prod-0027",
+          "sku": "BIS-002",
+          "name": "Bisagra de piano 1 m",
+          "qty": 1,
+          "unitPrice": 75,
+          "lineTotal": 75
+        },
+        {
+          "productId": "prod-0029",
+          "sku": "BIS-004",
+          "name": "Bisagra soldar 3\" reforzada (par)",
+          "qty": 1,
+          "unitPrice": 28,
+          "lineTotal": 28
+        },
+        {
+          "productId": "prod-0023",
+          "sku": "CIL-003",
+          "name": "Bombín llave-mariposa 60 mm",
+          "qty": 1,
+          "unitPrice": 175,
+          "lineTotal": 175
+        }
+      ],
+      "subTotal": 383,
+      "vatRate": 0.12,
+      "vat": 45.96,
+      "total": 428.96,
+      "status": "OPEN",
+      "createdAt": "2025-10-31T05:59:38.029Z"
+    }
+  },
+  {
+    "id": "37f07bf3-3c8b-48fa-8c7d-98de6f0577ff",
+    "ts": "2025-10-31T06:08:01.649Z",
+    "actor": "system",
+    "action": "CREATE",
+    "entity": "Sale",
+    "after": {
+      "id": "e53b0196-ddd1-41a9-a701-395ff393e585",
+      "number": "FAC-2025-00002",
+      "date": "2025-10-31",
+      "customerId": "c001",
+      "nit": "10234567",
+      "customerName": "Mario Hernández",
+      "currency": "GTQ",
+      "lines": [
+        {
+          "productId": "prod-0015",
+          "sku": "CAN-005",
+          "name": "Candado combinación 4 dígitos 50 mm",
+          "qty": 1,
+          "unitPrice": 95,
+          "lineTotal": 95
+        },
+        {
+          "productId": "prod-0012",
+          "sku": "CAN-002",
+          "name": "Candado hierro 50 mm arco largo",
+          "qty": 1,
+          "unitPrice": 49,
+          "lineTotal": 49
+        },
+        {
+          "productId": "prod-0024",
+          "sku": "CIL-004",
+          "name": "Bombín latón 50 mm",
+          "qty": 5,
+          "unitPrice": 120,
+          "lineTotal": 600
+        }
+      ],
+      "subTotal": 744,
+      "vatRate": 0.12,
+      "vat": 89.28,
+      "total": 833.28,
+      "status": "OPEN",
+      "createdAt": "2025-10-31T06:08:01.649Z"
+    }
+  },
+  {
+    "id": "17cd9d5d-12c5-40bb-a6c7-bd07ec963557",
+    "ts": "2025-10-31T06:09:53.301Z",
+    "actor": "system",
+    "action": "CREATE",
+    "entity": "Sale",
+    "after": {
+      "id": "1bcde084-a87d-4e13-9d4c-c9d3b4a4576a",
+      "number": "FAC-2025-00003",
+      "date": "2025-10-31",
+      "customerId": "c001",
+      "nit": "10234567",
+      "customerName": "Mario Hernández",
+      "currency": "GTQ",
+      "lines": [
+        {
+          "productId": "prod-0015",
+          "sku": "CAN-005",
+          "name": "Candado combinación 4 dígitos 50 mm",
+          "qty": 1,
+          "unitPrice": 95,
+          "lineTotal": 95
+        },
+        {
+          "productId": "prod-0012",
+          "sku": "CAN-002",
+          "name": "Candado hierro 50 mm arco largo",
+          "qty": 1,
+          "unitPrice": 49,
+          "lineTotal": 49
+        },
+        {
+          "productId": "prod-0024",
+          "sku": "CIL-004",
+          "name": "Bombín latón 50 mm",
+          "qty": 5,
+          "unitPrice": 120,
+          "lineTotal": 600
+        }
+      ],
+      "subTotal": 744,
+      "vatRate": 0.12,
+      "vat": 89.28,
+      "total": 833.28,
+      "status": "OPEN",
+      "createdAt": "2025-10-31T06:09:53.301Z"
+    }
+  },
+  {
+    "id": "9411c643-db88-434e-93d1-cf49b20b80e7",
+    "ts": "2025-10-31T06:10:21.246Z",
+    "actor": "system",
+    "action": "CREATE",
+    "entity": "Sale",
+    "after": {
+      "id": "0b35d574-59ea-4f23-afd4-32143a08ba0b",
+      "number": "FAC-2025-00004",
+      "date": "2025-10-31",
+      "customerId": "c001",
+      "nit": "10234567",
+      "customerName": "Mario Hernández",
+      "currency": "GTQ",
+      "lines": [
+        {
+          "productId": "prod-0015",
+          "sku": "CAN-005",
+          "name": "Candado combinación 4 dígitos 50 mm",
+          "qty": 1,
+          "unitPrice": 95,
+          "lineTotal": 95
+        },
+        {
+          "productId": "prod-0012",
+          "sku": "CAN-002",
+          "name": "Candado hierro 50 mm arco largo",
+          "qty": 1,
+          "unitPrice": 49,
+          "lineTotal": 49
+        },
+        {
+          "productId": "prod-0024",
+          "sku": "CIL-004",
+          "name": "Bombín latón 50 mm",
+          "qty": 5,
+          "unitPrice": 120,
+          "lineTotal": 600
+        }
+      ],
+      "subTotal": 744,
+      "vatRate": 0.12,
+      "vat": 89.28,
+      "total": 833.28,
+      "status": "OPEN",
+      "createdAt": "2025-10-31T06:10:21.246Z"
+    }
+  },
+  {
+    "id": "c0d8c489-591e-44b2-a1f6-264a71aaeedf",
+    "ts": "2025-10-31T06:10:45.705Z",
+    "actor": "system",
+    "action": "CREATE",
+    "entity": "Sale",
+    "after": {
+      "id": "d17feb58-146a-412f-aa96-34f7845830f4",
+      "number": "FAC-2025-00005",
+      "date": "2025-10-31",
+      "customerId": "c001",
+      "nit": "10234567",
+      "customerName": "Mario Hernández",
+      "currency": "GTQ",
+      "lines": [
+        {
+          "productId": "prod-0015",
+          "sku": "CAN-005",
+          "name": "Candado combinación 4 dígitos 50 mm",
+          "qty": 1,
+          "unitPrice": 95,
+          "lineTotal": 95
+        },
+        {
+          "productId": "prod-0012",
+          "sku": "CAN-002",
+          "name": "Candado hierro 50 mm arco largo",
+          "qty": 1,
+          "unitPrice": 49,
+          "lineTotal": 49
+        },
+        {
+          "productId": "prod-0024",
+          "sku": "CIL-004",
+          "name": "Bombín latón 50 mm",
+          "qty": 5,
+          "unitPrice": 120,
+          "lineTotal": 600
+        }
+      ],
+      "subTotal": 744,
+      "vatRate": 0.12,
+      "vat": 89.28,
+      "total": 833.28,
+      "status": "OPEN",
+      "createdAt": "2025-10-31T06:10:45.705Z"
+    }
+  },
+  {
+    "at": "2025-10-31T06:24:47.019Z",
+    "kind": "SALE_CREATE",
+    "id": "55aefb0e-5238-4504-94ba-ff7cd68d3bab",
+    "total": 361.76
+  },
+  {
+    "at": "2025-10-31T06:26:16.693Z",
+    "kind": "SALE_CREATE",
+    "id": "cea89d8c-e836-48d9-a846-e59a6e4b8fcf",
+    "total": 473.76
+  },
+  {
+    "at": "2025-10-31T06:26:55.232Z",
+    "kind": "SALE_CREATE",
+    "id": "e8203739-f14e-47b6-8f10-eb3145cc812e",
+    "total": 473.76
+  },
+  {
+    "at": "2025-10-31T06:27:27.674Z",
+    "kind": "SALE_CREATE",
+    "id": "1f0d9d9f-0ac8-4dfb-a0a8-516a333e3f0a",
+    "total": 473.76
+  },
+  {
+    "at": "2025-10-31T18:18:21.318Z",
+    "kind": "SALE_CREATE",
+    "id": "2c9c01ad-1f37-43c6-944a-28e66b9724bd",
+    "total": 316.96
+  },
+  {
+    "at": "2025-10-31T18:26:28.626Z",
+    "kind": "SALE_CREATE",
+    "id": "3401de3a-4fad-4991-9bcb-c5bd95dd0fdd",
+    "total": 39.2
+  },
+  {
+    "at": "2025-10-31T18:26:52.399Z",
+    "kind": "SALE_CREATE",
+    "id": "326c1960-ae2b-4fa2-b80e-6c29d9b97bac",
+    "total": 39.2
+  },
+  {
+    "at": "2025-10-31T18:33:50.980Z",
+    "kind": "SALE_CREATE",
+    "id": "9ef00ad6-f425-4536-a112-6ff6d2e08d4e",
+    "total": 94.08
+  },
+  {
+    "at": "2025-10-31T20:31:40.471Z",
+    "kind": "SALE_CREATE",
+    "id": "83bb2be4-e1b8-4cac-95a9-04d9187637fe",
+    "total": 39.2
+  },
+  {
+    "at": "2025-10-31T20:37:51.075Z",
+    "kind": "SALE_CREATE",
+    "id": "04f29cab-157a-4715-a77f-843fdcf94201",
+    "total": 39.2
+  },
+  {
+    "at": "2025-10-31T20:38:20.427Z",
+    "kind": "SALE_CREATE",
+    "id": "cf88e557-9426-494c-9305-30f826856fab",
+    "total": 84
+  },
+  {
+    "at": "2025-10-31T20:42:47.533Z",
+    "kind": "SALE_CREATE",
+    "id": "719c0960-10b0-4548-b48e-5cc871756218",
+    "total": 268.8
+  },
+  {
+    "at": "2025-11-03T00:47:12.799Z",
+    "kind": "USER_PASSWORD_MIGRATED",
+    "id": "usr-admin-0001",
+    "email": "admin@cefeco.com"
+  },
+  {
+    "at": "2025-11-03T02:21:39.813Z",
+    "kind": "SALE_CREATE",
+    "id": "97bd3058-5522-4216-9f35-5b163fe8bf1a",
+    "total": 189.28
+  },
+  {
+    "at": "2025-11-03T02:22:29.249Z",
+    "kind": "SALE_CREATE",
+    "id": "ded764d9-f8c3-4404-a929-86d31ab1866d",
+    "total": 115.36
+  },
+  {
+    "at": "2025-11-04T02:41:14.022Z",
+    "kind": "USER_CREATE",
+    "id": "05c4aa33-bb64-4785-b8b1-4907ce1eb2a9",
+    "email": "jdany.escobar@gmail.com"
+  }
+]

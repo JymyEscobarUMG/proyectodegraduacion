@@ -1,0 +1,23 @@
+[
+  {
+    "id": "b1",
+    "year": 2025,
+    "costCenter": "GENERAL",
+    "accountCode": "5.1.01",
+    "amount": 50000
+  },
+  {
+    "id": "b2",
+    "year": 2025,
+    "costCenter": "VENTAS",
+    "accountCode": "5.1.02",
+    "amount": 30000
+  },
+  {
+    "id": "a8729594-dcdc-47f5-89de-96a40a6765be",
+    "year": 2025,
+    "costCenter": "GENERALg",
+    "accountCode": "5.1.01",
+    "amount": 0
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "usr-admin-0001",
+    "email": "admin@cefeco.com",
+    "passwordHash": "$2b$11$WKIW4P0OViGoekExuPXr9ujzHJVRvGFawB9g0orqd.VOS0HhHCHlW",
+    "firstName": "Ana",
+    "lastName": "López",
+    "phone": "51234567",
+    "dpi": "1234567890101",
+    "role": "ADMIN",
+    "active": true,
+    "createdAt": "2025-10-31T00:00:00.000Z",
+    "updatedAt": "2025-10-31T00:00:00.000Z",
+    "lastLoginAt": "2025-11-04T02:25:11.464Z"
+  },
+  {
+    "id": "usr-seller-0001",
+    "email": "ventas@cefeco.com",
+    "passwordHash": "123456",
+    "firstName": "José",
+    "lastName": "Pérez",
+    "phone": "42123456",
+    "dpi": "2345678901201",
+    "role": "SELLER",
+    "active": true,
+    "createdAt": "2025-10-31T00:00:00.000Z",
+    "updatedAt": "2025-10-31T00:00:00.000Z"
+  },
+  {
+    "id": "05c4aa33-bb64-4785-b8b1-4907ce1eb2a9",
+    "email": "jdany.escobar@gmail.com",
+    "firstName": "Jymy",
+    "lastName": "Escobar",
+    "phone": "58465265",
+    "dpi": "58487892465455545654654654646546",
+    "role": "ADMIN",
+    "active": true,
+    "passwordHash": "$2b$12$NHxMh8iAslEYQMiEU2uUGu6FaWtO47LhHkxiLA/ICTTLdFOc0IMla",
+    "createdAt": "2025-11-04T02:41:14.022Z",
+    "updatedAt": "2025-11-04T02:41:14.022Z"
+  },
+  {
+    "id": "492f4453-f718-4c66-80f4-90bb46f0eed2",
+    "email": "jdany.escobar2@gmail.com",
+    "firstName": "Jymy Daniel",
+    "lastName": "Escobar Zacarias",
+    "phone": "52641840",
+    "dpi": "55555555555555",
+    "role": "USER",
+    "active": true,
+    "passwordHash": "$2b$12$iYn1YFmFPqeqS/k9VO9/CeqcHBsrPmhRXzLskrvbAcqYn2qeyTQX.",
+    "createdAt": "2025-11-04T03:09:50.510Z",
+    "updatedAt": "2025-11-04T03:09:50.510Z"
+  }
+]
